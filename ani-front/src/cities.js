@@ -1,0 +1,30 @@
+// Міста України: [українська назва, англійська]. Англійські потрібні для перекладу інтерфейсу.
+export const CITIES = [
+  ["Алчевськ", "Alchevsk"], ["Бахмут", "Bakhmut"], ["Бердичів", "Berdychiv"], ["Бердянськ", "Berdiansk"],
+  ["Берегове", "Berehove"], ["Біла Церква", "Bila Tserkva"], ["Білгород-Дністровський", "Bilhorod-Dnistrovskyi"],
+  ["Болехів", "Bolekhiv"], ["Бориспіль", "Boryspil"], ["Борислав", "Boryslav"], ["Бровари", "Brovary"],
+  ["Буча", "Bucha"], ["Вараш", "Varash"], ["Васильків", "Vasylkiv"], ["Ватутіне", "Vatutine"],
+  ["Вінниця", "Vinnytsia"], ["Вознесенськ", "Voznesensk"], ["Гайсин", "Haisyn"], ["Дніпро", "Dnipro"],
+  ["Донецьк", "Donetsk"], ["Дрогобич", "Drohobych"], ["Енергодар", "Enerhodar"], ["Євпаторія", "Yevpatoriia"],
+  ["Житомир", "Zhytomyr"], ["Жмеринка", "Zhmerynka"], ["Запоріжжя", "Zaporizhzhia"], ["Звягель", "Zviahel"],
+  ["Золотоноша", "Zolotonosha"], ["Івано-Франківськ", "Ivano-Frankivsk"], ["Ірпінь", "Irpin"], ["Ізмаїл", "Izmail"],
+  ["Кам'янське", "Kamianske"], ["Кам'янець-Подільський", "Kamianets-Podilskyi"], ["Канів", "Kaniv"],
+  ["Калуш", "Kalush"], ["Київ", "Kyiv"], ["Ковель", "Kovel"], ["Коломия", "Kolomyia"], ["Конотоп", "Konotop"],
+  ["Коростень", "Korosten"], ["Краматорськ", "Kramatorsk"], ["Кременчук", "Kremenchuk"], ["Кривий Ріг", "Kryvyi Rih"],
+  ["Кропивницький", "Kropyvnytskyi"], ["Лисичанськ", "Lysychansk"], ["Луганськ", "Luhansk"], ["Луцьк", "Lutsk"],
+  ["Лубни", "Lubny"], ["Львів", "Lviv"], ["Малин", "Malyn"], ["Маріуполь", "Mariupol"], ["Мелітополь", "Melitopol"],
+  ["Мена", "Mena"], ["Миколаїв", "Mykolaiv"], ["Могилів-Подільський", "Mohyliv-Podilskyi"], ["Моршин", "Morshyn"],
+  ["Мукачево", "Mukachevo"], ["Нікополь", "Nikopol"], ["Ніжин", "Nizhyn"], ["Нова Каховка", "Nova Kakhovka"],
+  ["Обухів", "Obukhiv"], ["Одеса", "Odesa"], ["Охтирка", "Okhtyrka"], ["Павлоград", "Pavlohrad"],
+  ["Первомайськ", "Pervomaisk"], ["Покровськ", "Pokrovsk"], ["Полтава", "Poltava"], ["Прилуки", "Pryluky"],
+  ["Рівне", "Rivne"], ["Ромни", "Romny"], ["Самбір", "Sambir"], ["Севастополь", "Sevastopol"],
+  ["Сєвєродонецьк", "Sievierodonetsk"], ["Сімферополь", "Simferopol"], ["Славутич", "Slavutych"],
+  ["Слов'янськ", "Sloviansk"], ["Сміла", "Smila"], ["Стрий", "Stryi"], ["Суми", "Sumy"], ["Тернопіль", "Ternopil"],
+  ["Трускавець", "Truskavets"], ["Тростянець", "Trostianets"], ["Умань", "Uman"], ["Ужгород", "Uzhhorod"],
+  ["Фастів", "Fastiv"], ["Харків", "Kharkiv"], ["Херсон", "Kherson"], ["Хмельницький", "Khmelnytskyi"],
+  ["Хуст", "Khust"], ["Червоноград", "Chervonohrad"], ["Черкаси", "Cherkasy"], ["Чернівці", "Chernivtsi"],
+  ["Чернігів", "Chernihiv"], ["Чоп", "Chop"], ["Чорноморськ", "Chornomorsk"], ["Шостка", "Shostka"],
+  ["Южноукраїнськ", "Pivdennoukrainsk"], ["Яремче", "Yaremche"],
+].sort((a, b) => a[0].localeCompare(b[0], "uk"));
+
+export const CITY_DICT = Object.fromEntries(CITIES);

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 105778,
+    "title": "Chainsaw Man",
+    "romaji": "Chainsaw Man",
+    "native": "チェンソーマン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105778-euxXZEIfDY2u.png",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Horror",
+      "Supernatural"
+    ],
+    "chapters": 232,
+    "volumes": 24,
+    "url": "https://anilist.co/manga/105778",
+    "popularity": 1
+  },
+  {
+    "id": 105398,
+    "title": "Solo Leveling",
+    "romaji": "Na Honjaman Level Up",
+    "native": "나 혼자만 레벨업",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105398-b673Vt5ZSuz3.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "chapters": 201,
+    "volumes": 15,
+    "url": "https://anilist.co/manga/105398",
+    "popularity": 2
+  },
+  {
+    "id": 101517,
+    "title": "Jujutsu Kaisen",
+    "romaji": "Jujutsu Kaisen",
+    "native": "呪術廻戦",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx101517-H3TdM3g5ZUe9.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Supernatural"
+    ],
+    "chapters": 272,
+    "volumes": 30,
+    "url": "https://anilist.co/manga/101517",
+    "popularity": 3
+  },
+  {
+    "id": 30002,
+    "title": "Berserk",
+    "romaji": "Berserk",
+    "native": "ベルセルク",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30002-Cul4OeN7bYtn.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Psychological"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30002",
+    "popularity": 4
+  },
+  {
+    "id": 30013,
+    "title": "One Piece",
+    "romaji": "ONE PIECE",
+    "native": "ONE PIECE",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30013-BeslEMqiPhlk.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30013",
+    "popularity": 5
+  },
+  {
+    "id": 53390,
+    "title": "Attack on Titan",
+    "romaji": "Shingeki no Kyojin",
+    "native": "進撃の巨人",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx53390-1RsuABC34P9D.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
+    "chapters": 141,
+    "volumes": 34,
+    "url": "https://anilist.co/manga/53390",
+    "popularity": 6
+  },
+  {
+    "id": 87216,
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "romaji": "Kimetsu no Yaiba",
+    "native": "鬼滅の刃",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87216-c9bSNVD10UuD.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Supernatural"
+    ],
+    "chapters": 207,
+    "volumes": 23,
+    "url": "https://anilist.co/manga/87216",
+    "popularity": 7
+  },
+  {
+    "id": 63327,
+    "title": "Tokyo Ghoul",
+    "romaji": "Tokyo Ghoul",
+    "native": "東京喰種 トーキョーグール",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx63327-glC9cDxYBja9.png",
+    "genres": [
+      "Action",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 144,
+    "volumes": 14,
+    "url": "https://anilist.co/manga/63327",
+    "popularity": 8
+  },
+  {
+    "id": 34632,
+    "title": "Goodnight Punpun",
+    "romaji": "Oyasumi Punpun",
+    "native": "おやすみプンプン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx34632-5xMDkx3pXsEh.png",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Slice of Life"
+    ],
+    "chapters": 147,
+    "volumes": 13,
+    "url": "https://anilist.co/manga/34632",
+    "popularity": 9
+  },
+  {
+    "id": 85486,
+    "title": "My Hero Academia",
+    "romaji": "Boku no Hero Academia",
+    "native": "僕のヒーローアカデミア",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85486-INqnYx8gL3eX.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": 432,
+    "volumes": 42,
+    "url": "https://anilist.co/manga/85486",
+    "popularity": 10
+  },
+  {
+    "id": 74347,
+    "title": "One-Punch Man",
+    "romaji": "One Punch-Man",
+    "native": "ワンパンマン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx74347-sZpmNJ5xLwRK.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/74347",
+    "popularity": 11
+  },
+  {
+    "id": 30656,
+    "title": "Vagabond",
+    "romaji": "Vagabond",
+    "native": "バガボンド",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30656-9mW113O7rDnA.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30656",
+    "popularity": 12
+  },
+  {
+    "id": 108556,
+    "title": "SPY x FAMILY",
+    "romaji": "SPY×FAMILY",
+    "native": "SPY×FAMILY",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx108556-NHjkz0BNJhLx.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/108556",
+    "popularity": 13
+  },
+  {
+    "id": 30642,
+    "title": "Vinland Saga",
+    "romaji": "Vinland Saga",
+    "native": "ヴィンランド・サガ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30642-0mjRDkf4THpo.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "chapters": 224,
+    "volumes": 29,
+    "url": "https://anilist.co/manga/30642",
+    "popularity": 14
+  },
+  {
+    "id": 119257,
+    "title": "Omniscient Reader",
+    "romaji": "Jeonjijeok Dokja Sijeom",
+    "native": "전지적 독자 시점",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx119257-Pi21aq3ey9GG.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/119257",
+    "popularity": 15
+  },
+  {
+    "id": 87423,
+    "title": "The Promised Neverland",
+    "romaji": "Yakusoku no Neverland",
+    "native": "約束のネバーランド",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87423-gPNtu8QbGped.jpg",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "chapters": 181,
+    "volumes": 20,
+    "url": "https://anilist.co/manga/87423",
+    "popularity": 16
+  },
+  {
+    "id": 106130,
+    "title": "Blue Lock",
+    "romaji": "Blue Lock",
+    "native": "ブルーロック",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx106130-yPNeuSu75ey1.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sports"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/106130",
+    "popularity": 17
+  },
+  {
+    "id": 72451,
+    "title": "Horimiya",
+    "romaji": "Horimiya",
+    "native": "ホリミヤ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx72451-vVXtRwyttjGG.png",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 152,
+    "volumes": 17,
+    "url": "https://anilist.co/manga/72451",
+    "popularity": 18
+  },
+  {
+    "id": 30012,
+    "title": "Bleach",
+    "romaji": "BLEACH",
+    "native": "BLEACH",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30012-1epmVfTSv2rr.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "chapters": 706,
+    "volumes": 74,
+    "url": "https://anilist.co/manga/30012",
+    "popularity": 19
+  },
+  {
+    "id": 86635,
+    "title": "Kaguya-sama: Love is War",
+    "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
+    "native": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86635-EdaLQmsn86Fy.png",
+    "genres": [
+      "Comedy",
+      "Psychological",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 281,
+    "volumes": 28,
+    "url": "https://anilist.co/manga/86635",
+    "popularity": 20
+  },
+  {
+    "id": 132029,
+    "title": "Dandadan",
+    "romaji": "Dandadan",
+    "native": "ダンダダン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132029-prGF4gePdSKv.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/132029",
+    "popularity": 21
+  },
+  {
+    "id": 102988,
+    "title": "Tokyo Revengers",
+    "romaji": "Tokyo卍Revengers",
+    "native": "東京卍リベンジャーズ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx102988-OoVJxQCH6fbR.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Romance",
+      "Supernatural"
+    ],
+    "chapters": 279,
+    "volumes": 31,
+    "url": "https://anilist.co/manga/102988",
+    "popularity": 22
+  },
+  {
+    "id": 30026,
+    "title": "Hunter x Hunter",
+    "romaji": "HUNTER×HUNTER",
+    "native": "HUNTER×HUNTER",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30026-uCvXMudMzmwI.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30026",
+    "popularity": 23
+  },
+  {
+    "id": 30003,
+    "title": "20th Century Boys",
+    "romaji": "20 Seiki Shounen",
+    "native": "20世紀少年",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30003-E84fwIh22LAQ.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "chapters": 249,
+    "volumes": 22,
+    "url": "https://anilist.co/manga/30003",
+    "popularity": 24
+  },
+  {
+    "id": 86123,
+    "title": "Black Clover",
+    "romaji": "Black Clover",
+    "native": "ブラッククローバー",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86123-Ill8uBdtvWrR.png",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": 392,
+    "volumes": 38,
+    "url": "https://anilist.co/manga/86123",
+    "popularity": 25
+  },
+  {
+    "id": 30001,
+    "title": "Monster",
+    "romaji": "MONSTER",
+    "native": "MONSTER",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "chapters": 162,
+    "volumes": 18,
+    "url": "https://anilist.co/manga/30001",
+    "popularity": 26
+  },
+  {
+    "id": 117195,
+    "title": "[Oshi no Ko]",
+    "romaji": "[Oshi no Ko]",
+    "native": "【推しの子】",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117195-r3kf8eF0xkDJ.png",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 171,
+    "volumes": 16,
+    "url": "https://anilist.co/manga/117195",
+    "popularity": 27
+  },
+  {
+    "id": 120760,
+    "title": "Kaiju No.8",
+    "romaji": "Kaijuu 8-gou",
+    "native": "怪獣８号",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx120760-MtXvMgujLBpe.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "chapters": 129,
+    "volumes": 16,
+    "url": "https://anilist.co/manga/120760",
+    "popularity": 28
+  },
+  {
+    "id": 97852,
+    "title": "Komi Can't Communicate",
+    "romaji": "Komi-san wa, Komyushou desu.",
+    "native": "古見さんは、コミュ症です。",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97852-M7vlc2OGR2gp.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 537,
+    "volumes": 37,
+    "url": "https://anilist.co/manga/97852",
+    "popularity": 29
+  },
+  {
+    "id": 31706,
+    "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+    "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run",
+    "native": "ジョジョの奇妙な冒険 スティール・ボール・ラン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31706-lRncu9VbcBB7.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Mystery",
+      "Supernatural"
+    ],
+    "chapters": 95,
+    "volumes": 24,
+    "url": "https://anilist.co/manga/31706",
+    "popularity": 30
+  },
+  {
+    "id": 87170,
+    "title": "Fire Punch",
+    "romaji": "Fire Punch",
+    "native": "ファイアパンチ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87170-nyuwcN7rU4pc.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "chapters": 83,
+    "volumes": 8,
+    "url": "https://anilist.co/manga/87170",
+    "popularity": 31
+  },
+  {
+    "id": 85611,
+    "title": "Tokyo Ghoul:re",
+    "romaji": "Tokyo Ghoul:re",
+    "native": "東京喰種-トーキョーグール-:re",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85611-Asb0BNP23NsJ.png",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 181,
+    "volumes": 16,
+    "url": "https://anilist.co/manga/85611",
+    "popularity": 32
+  },
+  {
+    "id": 65243,
+    "title": "Haikyu!!",
+    "romaji": "Haikyuu!!",
+    "native": "ハイキュー！！",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx65243-mR4MnJFmfaOF.png",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ],
+    "chapters": 404,
+    "volumes": 45,
+    "url": "https://anilist.co/manga/65243",
+    "popularity": 33
+  },
+  {
+    "id": 101583,
+    "title": "My Dress-Up Darling",
+    "romaji": "Sono Bisque Doll wa Koi wo Suru",
+    "native": "その着せ替え人形は恋をする",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx101583-VI1PT2QGGT8W.jpg",
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 119,
+    "volumes": 15,
+    "url": "https://anilist.co/manga/101583",
+    "popularity": 34
+  },
+  {
+    "id": 30021,
+    "title": "Death Note",
+    "romaji": "DEATH NOTE",
+    "native": "DEATH NOTE",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30021-FE6kmrfpuKyb.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "chapters": 108,
+    "volumes": 12,
+    "url": "https://anilist.co/manga/30021",
+    "popularity": 35
+  },
+  {
+    "id": 85143,
+    "title": "Tower of God",
+    "romaji": "Sinui Tap",
+    "native": "신의 탑",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85143-23oup3ETbFJk.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/85143",
+    "popularity": 36
+  },
+  {
+    "id": 30011,
+    "title": "Naruto",
+    "romaji": "NARUTO",
+    "native": "NARUTO -ナルト-",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx30011-9yUF1dXWgDOx.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "chapters": 700,
+    "volumes": 72,
+    "url": "https://anilist.co/manga/30011",
+    "popularity": 37
+  },
+  {
+    "id": 100994,
+    "title": "Hell’s Paradise: Jigokuraku",
+    "romaji": "Jigokuraku",
+    "native": "地獄楽",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100994-f6CMjiQQNVeS.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery",
+      "Supernatural"
+    ],
+    "chapters": 127,
+    "volumes": 13,
+    "url": "https://anilist.co/manga/100994",
+    "popularity": 38
+  },
+  {
+    "id": 85135,
+    "title": "A Silent Voice",
+    "romaji": "Koe no Katachi",
+    "native": "聲の形",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85135-11OOnyaqV71k.png",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 64,
+    "volumes": 7,
+    "url": "https://anilist.co/manga/85135",
+    "popularity": 39
+  },
+  {
+    "id": 125828,
+    "title": "Sakamoto Days",
+    "romaji": "SAKAMOTO DAYS",
+    "native": "SAKAMOTO DAYS",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx125828-p78Z8SflkfmO.jpg",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "chapters": 284,
+    "volumes": 31,
+    "url": "https://anilist.co/manga/125828",
+    "popularity": 40
+  },
+  {
+    "id": 98416,
+    "title": "Dr. STONE",
+    "romaji": "Dr. STONE",
+    "native": "Dr.STONE",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b98416-L44f4idEGMAX.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "chapters": 236,
+    "volumes": 27,
+    "url": "https://anilist.co/manga/98416",
+    "popularity": 41
+  },
+  {
+    "id": 31133,
+    "title": "Dorohedoro",
+    "romaji": "Dorohedoro",
+    "native": "ドロヘドロ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx31133-Jx6map3Oidz1.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Horror",
+      "Mystery"
+    ],
+    "chapters": 191,
+    "volumes": 23,
+    "url": "https://anilist.co/manga/31133",
+    "popularity": 42
+  },
+  {
+    "id": 30436,
+    "title": "Uzumaki: Spiral into Horror",
+    "romaji": "Uzumaki",
+    "native": "うずまき",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30436-Opk9ZubMPuDU.jpg",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Romance",
+      "Supernatural"
+    ],
+    "chapters": 20,
+    "volumes": 3,
+    "url": "https://anilist.co/manga/30436",
+    "popularity": 43
+  },
+  {
+    "id": 118586,
+    "title": "Frieren: Beyond Journey’s End",
+    "romaji": "Sousou no Frieren",
+    "native": "葬送のフリーレン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx118586-CXKgWikBFQgS.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/118586",
+    "popularity": 44
+  },
+  {
+    "id": 97553,
+    "title": "Three Days of Happiness",
+    "romaji": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+    "native": "寿命を買い取ってもらった。一年につき、一万円で。",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97553-vqJj5DFS8v2p.jpg",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Romance",
+      "Supernatural"
+    ],
+    "chapters": 18,
+    "volumes": 3,
+    "url": "https://anilist.co/manga/97553",
+    "popularity": 45
+  },
+  {
+    "id": 98263,
+    "title": "Witch Hat Atelier",
+    "romaji": "Tongari Boushi no Atelier",
+    "native": "とんがり帽子のアトリエ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx98263-kIeaTXrAbGkj.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/98263",
+    "popularity": 46
+  },
+  {
+    "id": 74489,
+    "title": "Land of the Lustrous",
+    "romaji": "Houseki no Kuni",
+    "native": "宝石の国",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx74489-5HtDCFfut8Be.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Psychological",
+      "Sci-Fi"
+    ],
+    "chapters": 120,
+    "volumes": 13,
+    "url": "https://anilist.co/manga/74489",
+    "popularity": 47
+  },
+  {
+    "id": 140475,
+    "title": "The Fragrant Flower Blooms With Dignity",
+    "romaji": "Kaoru Hana wa Rin to Saku",
+    "native": "薫る花は凛と咲く",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx140475-QEGtrmdvbpOv.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/140475",
+    "popularity": 48
+  },
+  {
+    "id": 30025,
+    "title": "Fullmetal Alchemist",
+    "romaji": "Hagane no Renkinjutsushi",
+    "native": "鋼の錬金術師",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30025-mpPVpCKFTowt.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": 116,
+    "volumes": 27,
+    "url": "https://anilist.co/manga/30025",
+    "popularity": 49
+  },
+  {
+    "id": 86964,
+    "title": "Bastard",
+    "romaji": "Hurejasik",
+    "native": "후레자식",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b86964-vTdn1Esqw3va.jpg",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Romance",
+      "Thriller"
+    ],
+    "chapters": 94,
+    "volumes": 5,
+    "url": "https://anilist.co/manga/86964",
+    "popularity": 50
+  },
+  {
+    "id": 107237,
+    "title": "Blue Period",
+    "romaji": "Blue Period",
+    "native": "ブルーピリオド",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107237-tyQXghsKmE0t.jpg",
+    "genres": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/107237",
+    "popularity": 51
+  },
+  {
+    "id": 46765,
+    "title": "Kingdom",
+    "romaji": "Kingdom",
+    "native": "キングダム",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx46765-KPXir4sRqJBW.png",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/46765",
+    "popularity": 52
+  },
+  {
+    "id": 100664,
+    "title": "Don't Toy With Me, Miss Nagatoro",
+    "romaji": "Ijiranaide, Nagatoro-san",
+    "native": "イジらないで、長瀞さん",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx100664-uzN5998CDxPJ.jpg",
+    "genres": [
+      "Comedy",
+      "Ecchi",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 189,
+    "volumes": 20,
+    "url": "https://anilist.co/manga/100664",
+    "popularity": 53
+  },
+  {
+    "id": 30051,
+    "title": "Slam Dunk",
+    "romaji": "SLAM DUNK",
+    "native": "SLAM DUNK",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30051-5KJyPlO7z5F4.png",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ],
+    "chapters": 276,
+    "volumes": 31,
+    "url": "https://anilist.co/manga/30051",
+    "popularity": 54
+  },
+  {
+    "id": 37375,
+    "title": "The Climber",
+    "romaji": "Kokou no Hito",
+    "native": "孤高の人",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx37375-wkgev4kXhamw.png",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Psychological",
+      "Sports"
+    ],
+    "chapters": 170,
+    "volumes": 17,
+    "url": "https://anilist.co/manga/37375",
+    "popularity": 55
+  },
+  {
+    "id": 54705,
+    "title": "The Flowers of Evil",
+    "romaji": "Aku no Hana",
+    "native": "惡の華",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx54705-78Th5SRaL0Ns.png",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Romance"
+    ],
+    "chapters": 58,
+    "volumes": 11,
+    "url": "https://anilist.co/manga/54705",
+    "popularity": 56
+  },
+  {
+    "id": 30936,
+    "title": "Homunculus",
+    "romaji": "Homunculus",
+    "native": "ホムンクルス",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30936-P55KMUW1sgLN.jpg",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 166,
+    "volumes": 15,
+    "url": "https://anilist.co/manga/30936",
+    "popularity": 57
+  },
+  {
+    "id": 33009,
+    "title": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
+    "romaji": "JoJo no Kimyou na Bouken: Stone Ocean",
+    "native": "ジョジョの奇妙な冒険 ストーンオーシャン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx33009-jF9dqLJcZC4n.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Supernatural"
+    ],
+    "chapters": 158,
+    "volumes": 17,
+    "url": "https://anilist.co/manga/33009",
+    "popularity": 58
+  },
+  {
+    "id": 169355,
+    "title": "Kagurabachi",
+    "romaji": "Kagurabachi",
+    "native": "カグラバチ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx169355-5pqzh1Wb4NOQ.png",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/169355",
+    "popularity": 59
+  },
+  {
+    "id": 140407,
+    "title": "The Greatest Estate Developer",
+    "romaji": "Yeokdaegeum Yeongji Seolgyesa",
+    "native": "역대급 영지 설계사",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx140407-fJQr0fmqq1IO.png",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "chapters": 222,
+    "volumes": null,
+    "url": "https://anilist.co/manga/140407",
+    "popularity": 60
+  },
+  {
+    "id": 105469,
+    "title": "Jujutsu Kaisen 0",
+    "romaji": "Jujutsu Kaisen 0: Tokyo Toritsu Jujutsu Koutou Senmon Gakkou",
+    "native": "呪術廻戦 0 東京都立呪術高等専門学校",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105469-IvLF5yIf6LBC.jpg",
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "chapters": 4,
+    "volumes": 1,
+    "url": "https://anilist.co/manga/105469",
+    "popularity": 61
+  },
+  {
+    "id": 98842,
+    "title": "Toilet-Bound Hanako-kun",
+    "romaji": "Jibaku Shounen Hanako-kun",
+    "native": "地縛少年 花子くん",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx98842-Ji0v423UZ4er.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Supernatural"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/98842",
+    "popularity": 62
+  },
+  {
+    "id": 30564,
+    "title": "Gantz",
+    "romaji": "GANTZ",
+    "native": "GANTZ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30564-RbyFbLzbnKea.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Ecchi",
+      "Horror",
+      "Psychological",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "chapters": 383,
+    "volumes": 37,
+    "url": "https://anilist.co/manga/30564",
+    "popularity": 63
+  },
+  {
+    "id": 128067,
+    "title": "SSS-Class Revival Hunter",
+    "romaji": "SSS-geup Jugeoya Saneun Hunter",
+    "native": "SSS급 죽어야 사는 헌터",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx128067-wnLBg6Cy1ncs.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/128067",
+    "popularity": 64
+  },
+  {
+    "id": 100230,
+    "title": "The Quintessential Quintuplets",
+    "romaji": "Go-toubun no Hanayome",
+    "native": "五等分の花嫁",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx100230-TA0RQ9d7RVas.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "chapters": 122,
+    "volumes": 14,
+    "url": "https://anilist.co/manga/100230",
+    "popularity": 65
+  },
+  {
+    "id": 30908,
+    "title": "Soul Eater",
+    "romaji": "Soul Eater",
+    "native": "ソウルイーター",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30908-nk6Ct4euJelZ.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "chapters": 117,
+    "volumes": 25,
+    "url": "https://anilist.co/manga/30908",
+    "popularity": 66
+  },
+  {
+    "id": 87395,
+    "title": "Grand Blue Dreaming",
+    "romaji": "Grand Blue",
+    "native": "ぐらんぶる",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87395-axsA49kSZp72.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life",
+      "Sports"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/87395",
+    "popularity": 67
+  },
+  {
+    "id": 144946,
+    "title": "Gachiakuta",
+    "romaji": "Gachiakuta",
+    "native": "ガチアクタ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx144946-cscic3n2SwdY.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/144946",
+    "popularity": 68
+  },
+  {
+    "id": 107098,
+    "title": "Record of Ragnarok",
+    "romaji": "Shuumatsu no Valkyrie",
+    "native": "終末のワルキューレ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx107098-zjO64Bc3Nrm5.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/107098",
+    "popularity": 69
+  },
+  {
+    "id": 101233,
+    "title": "The Way of the Househusband",
+    "romaji": "Gokushufudou",
+    "native": "極主夫道",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx101233-ipG2rYitNxyd.jpg",
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/101233",
+    "popularity": 70
+  },
+  {
+    "id": 30583,
+    "title": "Claymore",
+    "romaji": "CLAYMORE",
+    "native": "CLAYMORE",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30583-Ysqwu8uryIUX.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Horror"
+    ],
+    "chapters": 159,
+    "volumes": 27,
+    "url": "https://anilist.co/manga/30583",
+    "popularity": 71
+  },
+  {
+    "id": 98397,
+    "title": "Blood on the Tracks",
+    "romaji": "Chi no Wadachi",
+    "native": "血の轍",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx98397-5b3kSYyw7ykd.jpg",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Psychological"
+    ],
+    "chapters": 153,
+    "volumes": 17,
+    "url": "https://anilist.co/manga/98397",
+    "popularity": 72
+  },
+  {
+    "id": 30149,
+    "title": "BLAME!",
+    "romaji": "BLAME!",
+    "native": "BLAME!",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30149-YetcNrfacNVj.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Psychological",
+      "Sci-Fi"
+    ],
+    "chapters": 66,
+    "volumes": 10,
+    "url": "https://anilist.co/manga/30149",
+    "popularity": 73
+  },
+  {
+    "id": 86218,
+    "title": "Bloom Into You",
+    "romaji": "Yagate Kimi ni Naru",
+    "native": "やがて君になる",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86218-sIl9tnqHZQyh.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 53,
+    "volumes": 8,
+    "url": "https://anilist.co/manga/86218",
+    "popularity": 74
+  },
+  {
+    "id": 111233,
+    "title": "Call of the Night",
+    "romaji": "Yofukashi no Uta",
+    "native": "よふかしのうた",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx111233-bQQV6KWMBXz4.jpg",
+    "genres": [
+      "Comedy",
+      "Psychological",
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "chapters": 203,
+    "volumes": 20,
+    "url": "https://anilist.co/manga/111233",
+    "popularity": 75
+  },
+  {
+    "id": 86310,
+    "title": "Fire Force",
+    "romaji": "Enen no Shouboutai",
+    "native": "炎炎ノ消防隊",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx86310-OraykJ8bRNTr.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "chapters": 305,
+    "volumes": 34,
+    "url": "https://anilist.co/manga/86310",
+    "popularity": 76
+  },
+  {
+    "id": 100568,
+    "title": "The Horizon",
+    "romaji": "Supyeongseon",
+    "native": "수평선",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100568-4BC0PsdwU4bL.png",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Psychological"
+    ],
+    "chapters": 21,
+    "volumes": 3,
+    "url": "https://anilist.co/manga/100568",
+    "popularity": 77
+  },
+  {
+    "id": 86717,
+    "title": "Wotakoi: Love is Hard for Otaku",
+    "romaji": "Wotaku ni Koi wa Muzukashii",
+    "native": "ヲタクに恋は難しい",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86717-S7z7uizfTfEu.png",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 115,
+    "volumes": 11,
+    "url": "https://anilist.co/manga/86717",
+    "popularity": 78
+  },
+  {
+    "id": 79865,
+    "title": "Ajin: Demi-Human",
+    "romaji": "Ajin",
+    "native": "亜人",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b79865-rwKmISrhJJyP.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 99,
+    "volumes": 17,
+    "url": "https://anilist.co/manga/79865",
+    "popularity": 79
+  },
+  {
+    "id": 30104,
+    "title": "Yotsuba&!",
+    "romaji": "Yotsuba to!",
+    "native": "よつばと！",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30104-sUVzNlTWZ5cu.jpg",
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30104",
+    "popularity": 80
+  },
+  {
+    "id": 55515,
+    "title": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
+    "romaji": "JoJo no Kimyou na Bouken: JoJolion",
+    "native": "ジョジョの奇妙な冒険 ジョジョリオン",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx55515-HhCsfAsd7VK1.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Mystery",
+      "Supernatural"
+    ],
+    "chapters": 110,
+    "volumes": 27,
+    "url": "https://anilist.co/manga/55515",
+    "popularity": 81
+  },
+  {
+    "id": 54692,
+    "title": "Noragami: Stray God",
+    "romaji": "Noragami",
+    "native": "ノラガミ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx54692-3vWUzvrCyArN.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Romance",
+      "Supernatural"
+    ],
+    "chapters": 109,
+    "volumes": 27,
+    "url": "https://anilist.co/manga/54692",
+    "popularity": 82
+  },
+  {
+    "id": 86399,
+    "title": "That Time I Got Reincarnated as a Slime",
+    "romaji": "Tensei Shitara Slime datta Ken",
+    "native": "転生したらスライムだった件",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx86399-NwbRFVh5koqc.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/86399",
+    "popularity": 83
+  },
+  {
+    "id": 99943,
+    "title": "Rent-A-Girlfriend",
+    "romaji": "Kanojo, Okarishimasu",
+    "native": "彼女、お借りします",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx99943-DX7nDMeqSTk3.png",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Ecchi",
+      "Romance"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/99943",
+    "popularity": 84
+  },
+  {
+    "id": 54294,
+    "title": "Ao Haru Ride",
+    "romaji": "Ao Haru Ride",
+    "native": "アオハライド",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx54294-Nabu5Ag0L2ay.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 53,
+    "volumes": 13,
+    "url": "https://anilist.co/manga/54294",
+    "popularity": 85
+  },
+  {
+    "id": 114960,
+    "title": "Mashle: Magic and Muscles",
+    "romaji": "MASHLE",
+    "native": "マッシュル-MASHLE-",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx114960-pivAwNQDdiBa.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "chapters": 162,
+    "volumes": 18,
+    "url": "https://anilist.co/manga/114960",
+    "popularity": 86
+  },
+  {
+    "id": 30028,
+    "title": "Nana",
+    "romaji": "NANA",
+    "native": "NANA",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30028-VJqBC1ar6AxE.png",
+    "genres": [
+      "Drama",
+      "Music",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/30028",
+    "popularity": 87
+  },
+  {
+    "id": 116186,
+    "title": "Boy's Abyss",
+    "romaji": "Shounen no Abyss",
+    "native": "少年のアビス",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx116186-V270SY9BukUE.jpg",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Romance"
+    ],
+    "chapters": 185,
+    "volumes": 18,
+    "url": "https://anilist.co/manga/116186",
+    "popularity": 88
+  },
+  {
+    "id": 86551,
+    "title": "Made in Abyss",
+    "romaji": "Made in Abyss",
+    "native": "メイドインアビス",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86551-0EzmsMZiPSu9.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/86551",
+    "popularity": 89
+  },
+  {
+    "id": 33031,
+    "title": "Pandora Hearts",
+    "romaji": "Pandora Hearts",
+    "native": "パンドラハーツ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx33031-LzNWgqS69qAj.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "chapters": 107,
+    "volumes": 24,
+    "url": "https://anilist.co/manga/33031",
+    "popularity": 90
+  },
+  {
+    "id": 30598,
+    "title": "Fairy Tail",
+    "romaji": "FAIRY TAIL",
+    "native": "FAIRY TAIL",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30598-UOCymo2vPcWe.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Ecchi",
+      "Fantasy"
+    ],
+    "chapters": 549,
+    "volumes": 63,
+    "url": "https://anilist.co/manga/30598",
+    "popularity": 91
+  },
+  {
+    "id": 126297,
+    "title": "Teenage Mercenary",
+    "romaji": "Iphagyongbyeong",
+    "native": "입학용병",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx126297-SPiM7QtUnJ4P.jpg",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/126297",
+    "popularity": 92
+  },
+  {
+    "id": 61499,
+    "title": "Nisekoi: False Love",
+    "romaji": "Nisekoi",
+    "native": "ニセコイ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx61499-aXInaLRa6xv5.jpg",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 240,
+    "volumes": 25,
+    "url": "https://anilist.co/manga/61499",
+    "popularity": 93
+  },
+  {
+    "id": 86082,
+    "title": "Delicious in Dungeon",
+    "romaji": "Dungeon Meshi",
+    "native": "ダンジョン飯",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86082-MXizJxzbijdd.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "chapters": 111,
+    "volumes": 14,
+    "url": "https://anilist.co/manga/86082",
+    "popularity": 94
+  },
+  {
+    "id": 30336,
+    "title": "GTO: Great Teacher Onizuka",
+    "romaji": "GTO",
+    "native": "GTO",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30336-KWTPMwsNTeSa.png",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Ecchi"
+    ],
+    "chapters": 208,
+    "volumes": 25,
+    "url": "https://anilist.co/manga/30336",
+    "popularity": 95
+  },
+  {
+    "id": 100954,
+    "title": "Sweet Home",
+    "romaji": "Sweet Home",
+    "native": "스위트홈",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx100954-xY0Vw2sRRo8t.png",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "chapters": 141,
+    "volumes": 12,
+    "url": "https://anilist.co/manga/100954",
+    "popularity": 96
+  },
+  {
+    "id": 132182,
+    "title": "Blue Box",
+    "romaji": "Ao no Hako",
+    "native": "アオのハコ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx132182-maXh2QzYPrqR.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Sports"
+    ],
+    "chapters": 250,
+    "volumes": 28,
+    "url": "https://anilist.co/manga/132182",
+    "popularity": 97
+  },
+  {
+    "id": 106064,
+    "title": "Chained Soldier",
+    "romaji": "Mato Seihei no Slave",
+    "native": "魔都精兵のスレイブ",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx106064-WBMhTOo7UQ20.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Ecchi",
+      "Fantasy",
+      "Romance"
+    ],
+    "chapters": null,
+    "volumes": null,
+    "url": "https://anilist.co/manga/106064",
+    "popularity": 98
+  },
+  {
+    "id": 85141,
+    "title": "The God of High School",
+    "romaji": "God of High School",
+    "native": "갓 오브 하이스쿨",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85141-qHR957V3FVco.png",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "chapters": 569,
+    "volumes": null,
+    "url": "https://anilist.co/manga/85141",
+    "popularity": 99
+  },
+  {
+    "id": 85849,
+    "title": "ReLIFE",
+    "romaji": "ReLIFE",
+    "native": "ReLIFE",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx85849-TYAa7nhwSvbx.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Psychological",
+      "Romance",
+      "Slice of Life"
+    ],
+    "chapters": 238,
+    "volumes": 15,
+    "url": "https://anilist.co/manga/85849",
+    "popularity": 100
+  }
+]

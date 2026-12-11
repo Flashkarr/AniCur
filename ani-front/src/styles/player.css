@@ -1,0 +1,86 @@
+/* Плеєр за UI-Kit: шапка #13131D, вікно перегляду #07070C, таби джерел #3A3A58 */
+.pl { margin-top: 32px; background: var(--bg); border-radius: 4px; overflow: hidden; }
+.pl-title { padding: 18px 28px; font-weight: 700; background: var(--bg); }
+.pl-tabs { display: flex; gap: 12px; flex-wrap: wrap; padding: 10px 28px; background: var(--bg); }
+.pl-tabs button { background: var(--tab); border: none; color: var(--text); padding: 8px 28px; font: inherit; font-size: 13px; cursor: pointer; }
+.pl-tabs button.on { background: var(--accent); color: var(--bg); font-weight: 700; }
+.pl-screen { background: var(--player); padding: 20px 28px 24px; display: grid; gap: 16px; }
+.pl-selects select { background: var(--tab); color: var(--text); border: none; padding: 10px 14px; font: inherit; min-width: 140px; }
+.pl-video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: none; display: block; }
+.pl-empty { padding: 80px 0; text-align: center; color: var(--muted); display: grid; gap: 16px; justify-items: center; }
+.pl-empty .btn { display: inline-block; }
+.pl-nav { display: flex; justify-content: space-between; }
+.pl-nav button { background: var(--tab); color: var(--text); border: none; padding: 10px 20px; font: inherit; cursor: pointer; }
+.pl-nav button:disabled { opacity: .4; cursor: default; }
+
+/* Власний відеоплеєр */
+.vp { position: relative; background: #000; aspect-ratio: 16 / 9; outline: none; overflow: hidden; user-select: none; }
+.vp.full { aspect-ratio: auto; width: 100%; height: 100%; }
+.vp video { width: 100%; height: 100%; display: block; background: #000; object-fit: contain; cursor: pointer; }
+.vp-big { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; border: none; cursor: pointer;
+  background: rgba(19,19,29,.75); color: var(--accent); font-size: 34px; padding-left: 6px; }
+.vp-big:hover { background: var(--accent); color: var(--bg); }
+.vp-spin { position: absolute; inset: 0; margin: auto; width: 48px; height: 48px; border-radius: 50%;
+  border: 4px solid rgba(255,255,255,.25); border-top-color: var(--accent); animation: vp-rot .8s linear infinite; pointer-events: none; }
+@keyframes vp-rot { to { transform: rotate(360deg); } }
+.vp-bar { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 8px; opacity: 0; transition: opacity .2s;
+  background: linear-gradient(transparent, rgba(0,0,0,.85)); }
+.vp.ui .vp-bar, .vp:focus-within .vp-bar { opacity: 1; }
+.vp:not(.ui) { cursor: none; }
+.vp-seek { position: relative; height: 14px; display: flex; align-items: center; }
+.vp-seek::before { content: ""; position: absolute; left: 0; right: 0; height: 4px; border-radius: 2px; background: rgba(255,255,255,.25); }
+.vp-buf, .vp-done { position: absolute; left: 0; height: 4px; border-radius: 2px; pointer-events: none; }
+.vp-buf { background: rgba(255,255,255,.35); }
+.vp-done { background: var(--accent); }
+.vp-seek input[type=range] { position: absolute; inset: 0; width: 100%; margin: 0; opacity: 0; cursor: pointer; height: 14px; }
+.vp-row { display: flex; align-items: center; gap: 6px; color: #fff; }
+.vp-row button { background: none; border: none; color: #fff; font: inherit; font-size: 15px; padding: 6px 8px; cursor: pointer; border-radius: 4px; }
+.vp-row button:hover { background: rgba(255,255,255,.15); }
+.vp-row select { background: rgba(0,0,0,.5); color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: 4px; font: inherit; font-size: 12px; padding: 3px 4px; }
+.vp-time { font-size: 13px; padding: 0 6px; font-variant-numeric: tabular-nums; }
+.vp-grow { flex: 1; }
+.vp-vol { width: 80px; accent-color: var(--accent); }
+.pl-trailer { display: grid; gap: 12px; }
+.pl-note { color: var(--muted); font-size: 13px; margin: 0; }
+.pl-note a { color: var(--accent); }
+@media (max-width: 600px) { .vp-vol, .vp-time { display: none; } .vp-big { width: 60px; height: 60px; font-size: 24px; } }
+
+/* Список серій у плеєрі */
+.pl-eps { display: flex; flex-wrap: wrap; gap: 6px; max-height: 120px; overflow-y: auto; }
+.pl-eps button { min-width: 38px; padding: 7px 10px; border: 1px solid transparent; border-radius: 6px; background: var(--tab); color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
+.pl-eps button.ok { color: var(--text); border-color: var(--accent); }
+.pl-eps button.no { opacity: .55; }
+.pl-eps button.demo { color: var(--text); border-color: var(--tab); border-style: dashed; }
+.pl-eps button.ext { color: var(--text); border-color: var(--tab); }
+.pl-eps button.on { background: var(--accent); color: var(--bg); font-weight: 700; opacity: 1; }
+/* Підказка «Наступна серія» */
+.vp-next { position: absolute; right: 14px; bottom: 76px; display: flex; gap: 6px; z-index: 3; animation: vp-pop .25s ease; }
+.vp-next-btn { background: var(--accent); color: var(--bg); border: none; border-radius: 6px; padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer; }
+.vp-next-btn small { font-weight: 400; margin-left: 4px; }
+.vp-next-x { background: rgba(0,0,0,.6); color: #fff; border: none; border-radius: 6px; padding: 0 10px; cursor: pointer; }
+@keyframes vp-pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Вузькі екрани: панель керування не переноситься, кнопка «Наступна серія» не перекриває її */
+.vp-row button { white-space: nowrap; }
+@media (max-width: 560px) {
+  .vp-vol { display: none; }
+  .vp-row { gap: 2px; }
+  .vp-row button { padding: 6px 5px; font-size: 14px; }
+  .vp-time { padding: 0 2px; font-size: 12px; }
+  .vp-next { right: 8px; bottom: 66px; }
+  .vp-next-btn { padding: 8px 12px; font-size: 14px; }
+}
+
+/* Серія без відео на сайті: прев'ю серії, пояснення та кнопки на офіційні сервіси */
+.pl-nov { position: relative; aspect-ratio: 16 / 9; min-height: 220px; background: #000; overflow: hidden; display: grid; place-items: center; text-align: center; }
+.pl-nov-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; filter: blur(2px); }
+.pl-nov-body { position: relative; display: grid; gap: 12px; justify-items: center; padding: 20px; max-width: 620px; color: var(--muted); }
+.pl-nov-body b { color: var(--text); font-size: 18px; }
+.pl-nov-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.pl-nov-links .btn { display: inline-block; text-decoration: none; }
+
+/* Напис «10 с» при перемотці стрілками */
+.vp-flash { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 4; pointer-events: none;
+  background: rgba(19,19,29,.82); color: #fff; font-weight: 700; font-size: 22px; padding: 12px 20px; border-radius: 10px;
+  animation: vp-flash .7s ease forwards; }
+@keyframes vp-flash { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.9); } 15% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; } }

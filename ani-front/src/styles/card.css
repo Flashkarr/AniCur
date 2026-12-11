@@ -1,0 +1,14 @@
+/* Картка аніме за макетом: постер + перегляди ліворуч, дані й опис праворуч */
+.ac { display: flex; gap: 20px; padding: 20px; background: var(--card); border: 1px solid var(--tab); border-radius: 8px; transition: transform .15s, border-color .15s; }
+.ac:hover { transform: translateY(-3px); border-color: var(--accent); }
+.ac-left { flex: 0 0 42%; }
+.ac-poster { position: relative; aspect-ratio: 2 / 3; background: var(--card-dark); }
+.ac-views { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.ac-right { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.ac-head { font-weight: 700; font-size: 17px; padding-bottom: 4px; border-bottom: 1px solid var(--bg);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ac-fields { display: grid; gap: 6px; margin: 10px 0 22px; font-size: 14px; color: var(--muted); }
+.ac-desc { flex: 1; margin-top: 8px; font-size: 13px; color: var(--muted); min-height: 40px;
+  display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.ac-bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 12px; }
+.bubble { min-width: 46px; text-align: center; border: 1px solid var(--accent); color: var(--accent); border-radius: 4px; padding: 8px 10px; font-size: 13px; font-weight: 700; }

@@ -1,0 +1,73 @@
+/* Сторінка манги та рідер */
+.md-top { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 28px; margin-top: 12px; }
+.md-poster { aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; overflow: hidden; }
+.md-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.md-title { font-size: 28px; color: var(--accent); }
+.md-orig { color: var(--muted); margin: 2px 0 14px; }
+.md .d-label { min-width: 170px; }
+.md .d-row { align-items: baseline; flex-wrap: wrap; }
+.md-row { display: flex; gap: 14px; padding: 8px 0; border-bottom: 1px solid var(--bg); flex-wrap: wrap; }
+.md-row span { color: var(--muted); min-width: 160px; }
+.md-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.md-actions .btn, .md-actions .btn-ghost { display: inline-block; text-decoration: none; }
+.md-chapters-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.md-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.md-ch { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--tab); border-radius: 6px; padding: 10px 14px; min-width: 0; }
+.md-ch:hover { border-color: var(--accent); color: var(--accent); }
+.md-ch-n { font-weight: 600; white-space: nowrap; }
+.md-ch-t { color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
+.md-ch-l { margin-left: auto; font-size: 11px; color: var(--accent); }
+@media (max-width: 700px) { .md-top { grid-template-columns: 1fr; } .md-poster { max-width: 220px; } }
+
+.rd-title { font-size: 20px; margin-bottom: 12px; }
+.rd-title span { color: var(--muted); font-weight: 400; }
+.rd-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--gap); padding: 10px 14px; border-radius: 6px; margin: 8px 0 16px; }
+.rd-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rd-nav select { background: var(--tab); color: var(--text); border: none; padding: 8px 10px; border-radius: 6px; font: inherit; max-width: 200px; }
+.btn-ghost:disabled { opacity: .4; cursor: default; }
+.rd-modes { display: flex; gap: 4px; background: var(--tab); border-radius: 999px; padding: 3px; }
+.rd-modes button { background: none; border: none; color: var(--text); padding: 6px 14px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; }
+.rd-modes button.on { background: var(--accent); color: var(--bg); font-weight: 700; }
+.rd-pages { display: flex; flex-direction: column; align-items: center; background: #000; }
+.rd-pages img { width: 100%; max-width: 900px; height: auto; display: block; }
+.rd-single { display: grid; justify-items: center; gap: 12px; background: #000; padding-bottom: 12px; }
+.rd-single img { max-width: 100%; max-height: 90vh; width: auto; height: auto; cursor: pointer; }
+.rd-pager { display: flex; align-items: center; gap: 16px; color: #fff; }
+.rd-end { display: flex; justify-content: center; margin: 20px 0 8px; }
+.rd-end .btn { display: inline-block; }
+
+/* Читалка на сторінці манги */
+.mv { background: var(--card); border: 1px solid var(--tab); border-radius: 8px; padding: 12px; margin: 18px 0 8px; min-width: 0; outline: none; }
+.mv-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.mv-bar .btn-ghost { display: inline-block; text-decoration: none; }
+.mv-screen { background: #000; border-radius: 6px; height: min(82vh, 900px); overflow-y: auto; overscroll-behavior: contain; position: relative; }
+.mv-pages { display: flex; flex-direction: column; align-items: center; }
+.mv-pages img { width: 100%; max-width: 900px; height: auto; display: block; min-height: 200px; }
+.mv-single { min-height: 100%; display: grid; justify-items: center; align-content: start; gap: 10px; padding-bottom: 10px; }
+.mv-single img { max-width: 100%; max-height: calc(min(82vh, 900px) - 56px); width: auto; height: auto; cursor: pointer; }
+.mv-end { padding: 22px; color: var(--muted); text-align: center; }
+.mv-end .btn { display: inline-block; }
+.mv-msg { height: 100%; min-height: 240px; display: grid; place-content: center; justify-items: center; gap: 14px; color: var(--muted); text-align: center; padding: 20px; }
+.mv-foot { color: var(--muted); font-size: 12px; margin-top: 8px; }
+@media (max-width: 700px) { .mv-screen { height: 75vh; } .mv-bar { gap: 8px; } }
+button.md-ch { font: inherit; color: inherit; text-align: left; cursor: pointer; width: 100%; }
+.md-ch.on { border-color: var(--accent); background: var(--tab); }
+.mv-note { background: var(--card); border: 1px dashed var(--accent); border-radius: 8px; padding: 12px 14px; color: var(--muted); font-size: 14px; margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.mv-note .btn-ghost { display: inline-block; text-decoration: none; padding: 6px 12px; }
+.mv-note-msg { color: var(--text); }
+.mv-fail { position: sticky; top: 0; z-index: 2; background: #3b1d28; color: #fecdd3; padding: 10px 14px; font-size: 14px; border-bottom: 1px solid #7f1d3a; }
+.mv-fail .btn-ghost { display: inline-block; padding: 4px 10px; text-decoration: none; }
+.mv-foot a, .rd-source a { color: var(--accent); }
+.rd-source { color: var(--muted); font-size: 13px; text-align: center; margin: 12px 0 0; }
+
+/* Фільтр жанрів у каталозі манги */
+.genre-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: -8px 0 20px; }
+.chip { background: var(--card); color: var(--text); border: 1px solid var(--tab); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; transition: border-color .15s, background .15s; }
+.chip small { color: var(--muted); margin-left: 4px; font-size: 11px; }
+.chip:hover { border-color: var(--accent); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #062a30; font-weight: 700; }
+.chip.on small { color: #062a30; }
+.chip.more, .chip.reset { background: transparent; color: var(--muted); border-style: dashed; }
+
+/* Значок 18+ на постері картки манги */
+.ac-poster .ac-age { position: absolute; left: 8px; bottom: 8px; background: #c81e4a; color: #fff; font-size: 12px; font-weight: 800; padding: 3px 7px; border-radius: 4px; letter-spacing: .02em; }

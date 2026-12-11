@@ -1,0 +1,108 @@
+/* Логотип */
+.logo-img { height: 56px; width: auto; display: block; }
+.footer-logo { height: 120px; width: auto; display: block; }
+.support a { color: inherit; }
+.support a:hover { color: var(--accent); }
+
+/* Підказки пошуку */
+.search-wrap { position: relative; }
+.suggest { position: absolute; top: calc(100% + 6px); left: 0; width: 320px; max-width: 90vw; z-index: 40; background: var(--card); border-radius: 0 0 14px 14px; box-shadow: 0 10px 24px rgba(0, 0, 0, .5); overflow: hidden; }
+.sg-item { display: flex; gap: 12px; padding: 8px 12px; border-bottom: 1px solid var(--tab); align-items: stretch; }
+.sg-item:hover { background: var(--tab); }
+.sg-poster { width: 46px; aspect-ratio: 2 / 3; flex: 0 0 46px; background: var(--card-dark); border: 3px solid var(--tab); box-sizing: border-box; }
+.sg-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sg-text { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 2px 0; }
+.sg-text b { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sg-text small { font-size: 11px; color: var(--muted); }
+.sg-title { padding: 8px 12px 4px; font-size: 12px; font-weight: 700; }
+.sg-empty { padding: 14px 12px; color: var(--muted); font-size: 13px; }
+.sg-all { display: block; text-align: center; padding: 8px; font-size: 13px; color: var(--accent); border-bottom: 1px solid var(--tab); }
+
+/* Перемикач мови */
+.lang-switch { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; background: var(--field); border-radius: 999px; padding: 3px; flex: none; }
+.lang-switch button { position: relative; z-index: 1; background: none; border: none; color: var(--muted); font: inherit; font-size: 12px; font-weight: 700; padding: 7px 14px; cursor: pointer; border-radius: 999px; transition: color .2s; }
+.lang-switch button.on { color: var(--bg); }
+.lang-thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); background: var(--accent); border-radius: 999px; transition: transform .25s ease; }
+.lang-switch[data-lang="en"] .lang-thumb { transform: translateX(100%); }
+
+/* Стрічка постерів */
+.home .strip-wrap { padding: 0 34px; }
+.home .strip-prev, .home .strip-next { position: absolute; top: 40%; background: none; border: none; color: var(--muted); font-size: 38px; line-height: 1; cursor: pointer; padding: 0 6px; }
+.home .strip-prev { left: 0; }
+.home .strip-next { right: 0; }
+.home .strip-prev:hover, .home .strip-next:hover { color: var(--accent); }
+
+/* Картка: перегляди та рамка коментарів */
+.ac-views { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.ac-views .eye { height: 16px; width: auto; opacity: .85; }
+.bubble { min-width: 54px; height: 40px; display: inline-grid; place-items: center; border: none; border-radius: 0; padding: 0 8px 6px; background: url(/bubble.png) center / 100% 100% no-repeat; color: var(--accent); font-size: 13px; font-weight: 700; }
+
+/* Календар у сайдбарі */
+.pick { position: relative; margin-bottom: 10px; }
+.pick-btn { width: 100%; display: flex; align-items: center; gap: 10px; background: var(--card); border: none; border-radius: 3px; color: var(--muted); font: inherit; font-size: 14px; padding: 8px 12px; cursor: pointer; }
+.pick-btn .pick-val { color: var(--accent); }
+.pick-btn span:last-child { flex: 1; text-align: center; }
+.pick-arrow { font-size: 22px; line-height: 1; transform: rotate(-90deg); transition: transform .2s; color: var(--muted); }
+.pick-btn.open .pick-arrow { transform: rotate(90deg); }
+.pick-list { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; max-height: 190px; overflow-y: auto; display: grid; gap: 1px; background: var(--tab); padding: 6px; border-radius: 0 0 6px 6px; box-shadow: 0 8px 20px rgba(0, 0, 0, .5); }
+.pick-list button { background: none; border: none; color: var(--text); font: inherit; font-size: 13px; padding: 5px 2px; cursor: pointer; border-bottom: 1px solid var(--card); }
+.pick-list button:hover { color: var(--accent); }
+.pick-list button.on { color: var(--accent); font-weight: 700; }
+.pick-list .pick-clear { color: var(--muted); }
+
+/* Фільтр календаря в каталозі */
+.cat-filter { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; color: var(--muted); }
+.cat-filter b { color: var(--accent); }
+.cat-reset { background: var(--tab); border: none; color: var(--text); font: inherit; font-size: 12px; padding: 5px 14px; border-radius: 999px; cursor: pointer; }
+.cat-reset:hover { color: var(--accent); }
+
+.block p + p { margin-top: 10px; }
+select.pe-input { appearance: auto; }
+
+/* Спливаюче «Скопійовано!» */
+.toast { position: absolute; bottom: calc(100% + 8px); right: 0; background: var(--card); color: var(--accent); border: 1px solid var(--accent); padding: 6px 14px; border-radius: 8px; font-size: 13px; white-space: nowrap; box-shadow: 0 6px 16px rgba(0, 0, 0, .45); animation: toast-in .25s ease; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Градієнтні краї стрічки постерів */
+.home .strip-wrap::before, .home .strip-wrap::after { content: ""; position: absolute; top: 0; bottom: 0; width: 70px; z-index: 2; pointer-events: none; }
+.home .strip-wrap::before { left: 34px; background: linear-gradient(90deg, var(--panel), transparent); }
+.home .strip-wrap::after { right: 34px; background: linear-gradient(270deg, var(--panel), transparent); }
+.home .strip-prev, .home .strip-next { z-index: 3; }
+
+/* Кнопки входу в шапці */
+.auth-link { background: none; border: none; padding: 0; font: inherit; cursor: pointer; }
+
+/* Календар: вибір року й місяця в каталозі */
+.filters .select.cal { min-width: 120px; }
+
+/* Вибір області */
+.region { position: relative; }
+.region .pe-input { width: 100%; padding-right: 34px; }
+.region-clear { position: absolute; right: 8px; top: 8px; background: none; border: none; color: var(--muted); cursor: pointer; font-size: 14px; }
+.region-clear:hover { color: var(--accent); }
+.region-list { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 4px); max-height: 220px; overflow-y: auto; background: var(--card); border-radius: 8px; box-shadow: 0 10px 24px rgba(0, 0, 0, .5); }
+.region-list button { display: block; width: 100%; text-align: left; background: none; border: none; color: var(--text); font: inherit; font-size: 14px; padding: 9px 14px; cursor: pointer; }
+.region-list button:hover { background: var(--tab); color: var(--accent); }
+.region-list button.on { color: var(--accent); font-weight: 700; }
+.region-empty { padding: 10px 14px; color: var(--muted); font-size: 13px; }
+.cal-search:disabled { opacity: .5; cursor: default; }
+
+/* Нова манга у сайдбарі: стрічка по 2 обкладинки зі стрілками */
+.side-strip { display: flex; align-items: center; gap: 4px; }
+.side-strip > button { background: none; border: none; color: var(--muted); font-size: 30px; line-height: 1; cursor: pointer; padding: 0 2px; }
+.side-strip > button:hover { color: var(--accent); }
+.side-strip-list { flex: 1; min-width: 0; display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
+.side-strip-list::-webkit-scrollbar { display: none; }
+.side-strip-item { flex: 0 0 calc(50% - 5px); scroll-snap-align: start; color: var(--text); font-size: 12px; text-align: center; }
+.side-strip-item img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; border: 3px solid var(--card); background: var(--card-dark); }
+.side-strip-item:hover img { border-color: var(--accent); }
+.side-strip-item span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; }
+a.ac { color: inherit; text-decoration: none; }
+a.footer-item { display: block; color: inherit; text-decoration: none; }
+a.footer-item:hover, .footer-title:hover { color: var(--accent); }
+
+/* Підказки пошуку: позначка «Аніме» / «Манга» і сторінка всіх результатів */
+.sg-tag { display: inline-block; padding: 0 6px; border-radius: 3px; background: var(--tab); color: var(--text); font-size: 10px; font-weight: 700; letter-spacing: .02em; }
+.sg-tag.manga { background: var(--accent); color: #062a30; }
+.search-block { margin-bottom: 28px; }
+.search-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }

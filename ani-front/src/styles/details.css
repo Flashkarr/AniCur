@@ -1,0 +1,56 @@
+/* Сторінка аніме за макетом */
+.d-top { display: grid; grid-template-columns: 300px minmax(0, 1fr) 260px; gap: 24px; margin-top: 16px; align-items: start; }
+@media (max-width: 1000px) { .d-top { grid-template-columns: 1fr; } .d-left { max-width: 300px; } }
+.d-poster { aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; }
+.d-trailer { width: 100%; margin-top: 12px; padding: 16px; background: var(--tab); border: none; color: var(--text); font: inherit; font-size: 18px; border-radius: 4px; }
+.d-info { display: grid; gap: 16px; padding-top: 12px; }
+.d-row { display: flex; align-items: center; gap: 12px; color: var(--text); }
+.d-label { color: var(--muted); min-width: 130px; }
+.d-top3 { background: var(--card-dark); border-radius: 4px; padding: 14px; display: grid; gap: 10px; }
+.d-top3 h3 { margin: 0 0 4px; text-align: center; font-size: 17px; }
+.d-top-item { display: grid; grid-template-columns: 90px 1fr; grid-template-rows: auto 1fr; gap: 0 12px; }
+.d-top-poster { grid-row: 1 / 3; aspect-ratio: 1 / 1.1; background: var(--card); }
+.d-top-name { font-weight: 700; }
+.d-top-sub { align-self: end; font-size: 12px; color: var(--muted); }
+.d-top-item:hover .d-top-name { color: var(--accent); }
+.d-hr { border: none; border-top: 1px solid var(--tab); margin: 28px 0 0; }
+.d-desc { white-space: pre-line; font-size: 14px; color: var(--text); }
+
+/* Оцінка, закладки */
+.d-rate { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 4px; padding: 14px 0; border-bottom: 1px solid var(--tab); }
+.d-rate-stars { display: flex; gap: 6px; }
+.d-rate-stars button { background: none; border: none; font-size: 30px; line-height: 1; color: var(--star-off); cursor: pointer; padding: 0; }
+.d-rate-stars button.on { color: var(--star); }
+.d-share-wrap { margin-left: auto; position: relative; display: inline-flex; }
+.d-share { background: none; border: none; width: 44px; height: 40px; display: grid; place-items: center; cursor: pointer; opacity: .85; }
+.d-share:hover { opacity: 1; }
+.d-share img { width: 26px; height: auto; }
+.d-bookmark { background: var(--tab); border: none; color: var(--text); padding: 12px 20px; font: inherit; font-size: 14px; border-radius: 4px; cursor: pointer; }
+.d-bookmark:hover { color: var(--accent); }
+
+/* Плитки: інші серії, схожі аніме, закладки */
+.d-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px; }
+.d-tile { display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
+.d-tile-poster { aspect-ratio: 3 / 4; background: var(--card-dark); margin-bottom: 6px; }
+.d-tile b { font-size: 15px; }
+.d-tile span { font-size: 12px; color: var(--muted); }
+a.d-tile:hover b { color: var(--accent); }
+
+/* Коментарі */
+.d-comments-bar { margin-top: 32px; background: var(--card-dark); text-align: center; font-weight: 700; font-size: 18px; padding: 18px; }
+.d-comments { background: var(--gap); padding: 18px; display: grid; gap: 18px; }
+.d-sort { display: flex; gap: 14px; flex-wrap: wrap; }
+.d-sort button { background: var(--card); border: none; color: var(--text); padding: 10px 32px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.d-sort button.on { background: var(--tab); }
+.d-comment { display: flex; gap: 20px; }
+.d-comment-main { flex: 1; min-width: 0; }
+.d-comment-meta { display: flex; gap: 28px; font-size: 12px; color: var(--muted); }
+.d-comment-text { height: 36px; background: var(--card); margin: 4px 0; }
+.d-comment-reply { font-size: 12px; display: flex; gap: 14px; align-items: center; }
+.d-comment-reply span { font-size: 20px; color: var(--like); }
+.d-comment-reply .liked { color: var(--like-on); }
+.d-pages { display: flex; justify-content: center; gap: 14px; color: var(--muted); }
+.d-pages b { background: var(--accent); color: var(--bg); padding: 0 8px; border-radius: 3px; }
+
+.d-tile-btn { background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 0; }
+.d-tile-btn:hover b { color: var(--accent); }

@@ -1,0 +1,52 @@
+@baseUrl = http://localhost:5080
+@adminToken = ВСТАВТЕ_ТОКЕН_АДМІНІСТРАТОРА
+@userToken = ВСТАВТЕ_ТОКЕН_ЗВИЧАЙНОГО_КОРИСТУВАЧА
+
+### Публічний вхід — використайте власний пароль
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "emailOrUsername": "your-admin-username",
+  "password": "your-password"
+}
+
+### Захищена статистика
+GET {{baseUrl}}/api/admin/overview
+Authorization: Bearer {{adminToken}}
+
+### Захищений список аніме
+GET {{baseUrl}}/api/admin/anime?page=1&pageSize=12
+Authorization: Bearer {{adminToken}}
+
+### Поточний прогрес масового імпорту
+GET {{baseUrl}}/api/admin/anime/import/popular/status
+Authorization: Bearer {{adminToken}}
+
+### Запустити топ-20 (інші варіанти: 100, 500)
+POST {{baseUrl}}/api/admin/anime/import/popular
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{
+  "count": 20
+}
+
+### Зупинити активний масовий імпорт
+POST {{baseUrl}}/api/admin/anime/import/popular/cancel
+Authorization: Bearer {{adminToken}}
+
+### Захищений список жанрів
+GET {{baseUrl}}/api/admin/genres
+Authorization: Bearer {{adminToken}}
+
+### Захищений список користувачів
+GET {{baseUrl}}/api/admin/users?page=1&pageSize=12
+Authorization: Bearer {{adminToken}}
+
+### Без токена — очікується 401
+GET {{baseUrl}}/api/admin/overview
+
+### З токеном звичайного User — очікується 403
+GET {{baseUrl}}/api/admin/overview
+Authorization: Bearer {{userToken}}

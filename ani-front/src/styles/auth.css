@@ -1,0 +1,45 @@
+/* Вікно входу / реєстрації поверх сторінки */
+.am-backdrop { position: fixed; inset: 0; z-index: 100; display: flex; justify-content: center; align-items: flex-start; padding: 4vh 12px 24px; overflow-y: auto; background: rgba(8, 8, 18, .55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: am-fade .25s ease; }
+.am-dialog { position: relative; background: center / 100% 100% no-repeat; display: flex; container-type: inline-size; animation: am-drop .4s cubic-bezier(.2, .8, .2, 1); filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .45)); }
+.am-tall { width: min(800px, 100%); aspect-ratio: 2314 / 1791; background-image: url(/blob-1.png); }
+.am-wide { width: min(720px, 100%); aspect-ratio: 2458 / 1269; background-image: url(/blob-2.png); }
+@keyframes am-drop { from { transform: translateY(-80px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes am-fade { from { opacity: 0; } to { opacity: 1; } }
+
+.am-close { position: absolute; top: 12%; right: 11%; background: none; border: none; color: var(--text); opacity: .75; cursor: pointer; padding: 4px; line-height: 0; }
+.am-close:hover { opacity: 1; color: var(--accent); }
+
+/* Відступи в cqw: відсотки від ширини самого вікна, а не екрана */
+.am-tall .am-form { padding: 9cqw 17cqw 10cqw; }
+.am-wide .am-form { padding: 8cqw 17cqw; }
+.am-form { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 12px; min-width: 0; }
+.am-form h1 { text-align: center; font-size: clamp(18px, 3.4cqw, 26px); margin-bottom: 2px; }
+.am-field { width: 100%; background: #26263a; border: 1px solid transparent; border-radius: 4px; color: var(--text); font-family: inherit; font-style: italic; font-size: 15px; padding: 11px 16px; box-shadow: 0 4px 8px rgba(0, 0, 0, .35); outline: none; transition: border-color .15s, box-shadow .15s; }
+.am-field::placeholder { color: var(--muted); }
+.am-field:focus { border-color: var(--accent); box-shadow: 0 4px 12px rgba(20, 180, 200, .25); }
+.am-btn { align-self: center; background: #26263a; color: var(--text); border: 1px solid transparent; border-radius: 999px; padding: 12px 40px; font: inherit; font-size: 15px; cursor: pointer; box-shadow: 0 4px 8px rgba(0, 0, 0, .4); transition: border-color .15s, color .15s; }
+.am-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.am-btn:disabled { opacity: .55; cursor: default; }
+.am-error { color: var(--error); text-align: center; font-size: 14px; }
+.am-note { color: var(--muted); text-align: center; font-size: 13px; }
+.am-links { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; font-size: 14px; }
+.am-links button, .am-inline { background: none; border: none; padding: 0; font: inherit; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.am-links button:hover, .am-inline:hover { color: var(--accent); }
+.am-inline { color: var(--accent); }
+
+.am-check { display: flex; align-items: center; gap: 12px; font-size: 14px; cursor: pointer; }
+.am-check input { position: absolute; opacity: 0; width: 0; height: 0; }
+.am-box { flex: 0 0 30px; height: 30px; border: 2px solid var(--text); border-radius: 6px; display: grid; place-items: center; transition: background .15s, border-color .15s; }
+.am-check input:checked + .am-box { background: var(--accent); border-color: var(--accent); }
+.am-check input:checked + .am-box::after { content: "✓"; color: var(--bg); font-weight: 800; font-size: 18px; line-height: 1; }
+.am-check input:focus-visible + .am-box { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.privacy { display: grid; gap: 10px; font-size: 14px; line-height: 1.5; }
+.privacy h2 { font-size: 22px; }
+
+@media (max-width: 560px) {
+  .am-tall, .am-wide { aspect-ratio: auto; }
+  .am-tall .am-form, .am-wide .am-form { padding: 64px 14cqw 56px; }
+  .am-close { top: 22px; right: 8cqw; }
+}
+.am-backdrop { align-items: center; }

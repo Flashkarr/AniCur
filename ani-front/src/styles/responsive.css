@@ -1,0 +1,55 @@
+/* Адаптивність: сайт підлаштовується під будь-яку ширину вікна (від телефону до великого монітора).
+   Підключається останнім, щоб перебивати базові правила. */
+img { max-width: 100%; }
+.panel { width: 100%; }
+.home, .home-main, .sidebar, .side-box, .cards-grid > *, .page-head > * { min-width: 0; }
+
+/* Сторінка політики */
+.privacy-page { max-width: 820px; margin: 0 auto; }
+.privacy-actions { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.btn-ghost { background: var(--tab); color: var(--text); border: none; border-radius: 999px; padding: 8px 20px; font: inherit; cursor: pointer; }
+.btn-ghost:hover { color: var(--accent); }
+
+/* Стрічка манги в сайдбарі: фіксований розмір обкладинок, не розтягує сітку */
+.side-strip { width: 100%; min-width: 0; }
+.side-strip-item img { max-height: 190px; }
+
+/* Шапка */
+.nav { flex-wrap: wrap; }
+@media (max-width: 1100px) {
+  .home-grid { grid-template-columns: minmax(0, 1fr); }
+  .sidebar { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
+}
+@media (max-width: 900px) {
+  .nav { order: 3; width: 100%; justify-content: center; margin-right: 0; }
+  .nav-link { padding: 8px 16px; }
+  .header-inner { justify-content: space-between; }
+  .search-wrap { flex: 1 1 200px; }
+}
+@media (max-width: 700px) {
+  .panel { padding: 16px 12px 36px; }
+  .page-title { font-size: 22px; }
+  .page-head { align-items: flex-start; }
+  .filters { width: 100%; }
+  .filters .input, .filters .select { flex: 1 1 140px; width: auto; min-width: 0; }
+  .home .banner { height: 130px; }
+  .home .banner h1 { font-size: 24px; padding: 0 12px; }
+  .home .strip-wrap { padding: 0 26px; }
+  .home .strip-item { flex-basis: 96px; }
+  .home .strip-wrap::before, .home .strip-wrap::after { width: 30px; }
+  .home .strip-wrap::before { left: 26px; } .home .strip-wrap::after { right: 26px; }
+  .home .home-main { padding: 12px 10px 18px; }
+  .footer-cols { flex-direction: column; align-items: stretch; }
+  .footer-col { min-width: 0; }
+  .footer-bottom { flex-direction: column; align-items: center; gap: 16px; }
+}
+@media (max-width: 520px) {
+  .ac { flex-direction: column; align-items: center; padding: 14px; }
+  .ac-left { flex-basis: auto; width: min(220px, 70%); }
+  .ac-right { width: 100%; }
+  .user-box { font-size: 12px; }
+  .d-row { flex-wrap: wrap; }
+  .d-label { min-width: 0; }
+}
+/* Великі екрани: контент не розтягується безмежно */
+@media (min-width: 1600px) { .panel, .header-inner, .footer-inner { max-width: 1400px; } }

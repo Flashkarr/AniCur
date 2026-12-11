@@ -1,0 +1,2 @@
+/* Підвал з артом */
+footer.footer { background: linear-gradient(rgba(20, 20, 35, .15), rgba(20, 20, 35, .25)), url(/banner.jpg) center / cover; min-height: 300px; }

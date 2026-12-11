@@ -1,0 +1,55 @@
+/* Меню користувача */
+.user-menu { position: relative; }
+.user-menu .user-box { background: none; border: none; color: inherit; font: inherit; cursor: pointer; }
+.user-online { font-size: 11px; border-top: 1px solid var(--muted); text-align: left; padding-top: 1px; }
+.dropdown { position: absolute; top: calc(100% + 6px); right: 0; z-index: 30; min-width: 150px; background: var(--tab); display: grid; box-shadow: 0 6px 18px rgba(0, 0, 0, .4); }
+.dropdown a, .dropdown button { background: none; border: none; color: var(--text); font: inherit; font-size: 13px; padding: 10px 16px; text-align: center; cursor: pointer; }
+.dropdown a:hover, .dropdown button:hover { background: var(--card); color: var(--accent); }
+.avatar.big { width: 64px; height: 64px; flex: 0 0 64px; background: var(--muted); }
+
+/* Календар у правій колонці */
+.cal-row { display: flex; align-items: center; justify-content: space-between; background: var(--card); border-radius: 3px; padding: 4px 10px; margin-bottom: 10px; font-size: 13px; color: var(--accent); }
+.cal-row button { background: none; border: none; color: var(--muted); font-size: 22px; cursor: pointer; }
+.cal-search { display: block; width: 100px; margin: 0 auto; text-align: center; background: var(--tab); border-radius: 999px; padding: 4px 0; font-size: 12px; }
+
+/* Профіль */
+.pf-card { background: var(--gap); border-radius: 6px; padding: 40px 48px 32px; }
+.pf-top { display: flex; gap: 48px; padding-bottom: 20px; border-bottom: 1px solid var(--tab); }
+.pf-avatar { position: relative; width: 160px; height: 160px; border-radius: 50%; overflow: hidden; background: linear-gradient(var(--muted) 62%, var(--logo-2) 62%); }
+.pf-cam { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); font-size: 28px; opacity: .8; }
+.pf-online { display: flex; align-items: center; gap: 10px; margin-top: 8px; justify-content: center; }
+.pf-online i { width: 24px; height: 24px; border-radius: 50%; background: #00ff00; }
+.pf-info { flex: 1; display: grid; gap: 10px; align-content: start; color: var(--muted); }
+.pf-info h2 { color: var(--text); font-size: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--tab); margin-bottom: 4px; }
+.pf-label { margin: 18px 0 8px; color: var(--text); }
+.pf-about { min-height: 56px; max-width: 640px; background: var(--tab); padding: 10px 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.pf-actions { display: flex; justify-content: flex-end; margin-top: 8px; }
+.pf-btn { background: var(--tab); border: none; color: var(--text); padding: 16px 34px; border-radius: 14px; font: inherit; cursor: pointer; box-shadow: 0 4px 10px rgba(0, 0, 0, .3); }
+.pf-btn.small { padding: 6px 28px; font-size: 13px; border-radius: 999px; }
+.pf-btn.primary { background: var(--card); }
+.pf-btn:disabled { opacity: .55; cursor: default; }
+.pf-btn:not(:disabled):hover { color: var(--accent); }
+@media (max-width: 700px) { .pf-top { flex-direction: column; align-items: center; } .pf-card { padding: 24px 16px; } }
+
+/* Редагування профілю */
+.pe-card { max-width: 860px; margin: 0 auto; background: var(--gap); border-radius: 6px; }
+.pe-section { padding: 28px 90px; border-bottom: 1px solid var(--bg); display: grid; gap: 20px; }
+.pe-section:last-child { border-bottom: none; }
+.pe-row { display: flex; align-items: center; gap: 18px; font-size: 20px; }
+.pe-row span { min-width: 210px; }
+.pe-input { flex: 1; width: 100%; background: var(--tab); border: none; color: var(--text); padding: 12px 14px; font: inherit; font-size: 16px; box-shadow: 0 3px 6px rgba(0, 0, 0, .25); }
+.pe-input:focus { outline: 1px solid var(--accent); }
+.pe-avatar-row { display: flex; align-items: center; gap: 40px; }
+.pe-avatar { width: 160px; height: 160px; border-radius: 50%; background: var(--muted); }
+.pe-actions { display: flex; justify-content: center; gap: 100px; margin-top: 10px; }
+@media (max-width: 700px) { .pe-section { padding: 20px 16px; } .pe-row { flex-direction: column; align-items: stretch; gap: 6px; } .pe-row span { min-width: 0; } }
+
+/* Мої коментарі */
+.mc-card { background: var(--gap); border-radius: 6px; padding: 24px 28px 36px; display: grid; gap: 22px; }
+.mc-film { font-weight: 700; font-size: 20px; margin-bottom: 8px; }
+.mc-body { display: flex; gap: 18px; }
+.mc-main { flex: 1; max-width: 900px; }
+.mc-meta { display: flex; gap: 40px; font-size: 12px; color: var(--muted); }
+.mc-text { min-height: 36px; background: var(--tab); margin: 4px 0; padding: 8px 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.mc-reply { display: flex; gap: 20px; align-items: center; font-size: 15px; }
+.mc-reply span { font-size: 28px; line-height: 1; color: var(--like); }

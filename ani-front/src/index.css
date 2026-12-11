@@ -1,0 +1,248 @@
+/* Кольори з UI-Kit макета AniComfort (UI-Kit: Кольори) */
+:root {
+  /* Фони */
+  --bg: #13131D;          /* фон сторінки, шапка модуля плеєра */
+  --gap: #1A1A26;         /* міжколонковий відступ, внутрішні блоки, обкладинка тайтлу */
+  --panel: #29293F;       /* центральний контейнер контенту */
+  --card: #404063;        /* картки, поля реєстрації, стрілки слайдера */
+  --card-dark: #1A1A26;   /* обкладинки тайтлів (заглушки постерів) */
+  --nav: #2D2D40;         /* верхня панель навігації */
+  --field: #29293F;       /* поле пошуку, кнопки (1) */
+  --tab: #3A3A58;         /* таби джерел, кнопки (2), вікно перегляду */
+  --player: #07070C;      /* відеоплеєр */
+  /* Текст, іконки, кнопки */
+  --accent: #15B2C3;
+  --text: #F0F2F8;
+  --muted: #C8C8D5;       /* другорядний текст */
+  --icon: #B0B5C6;        /* іконка пошуку */
+  --star: #FFCD36;        /* рейтинг */
+  --star-off: #5b5a7d;
+  --like: #E1EAFF;
+  --like-on: #FF3939;
+  --logo-1: #E6E8EE;
+  --logo-2: #9DA3B4;
+  --error: #ff8a8a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+a { color: inherit; text-decoration: none; }
+h1, h2 { margin: 0; }
+
+.panel {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 40px 56px;
+  background: var(--panel);
+}
+@media (max-width: 700px) { .panel { padding: 20px 14px 40px; } }
+
+.page-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.page-title { color: var(--accent); font-size: 28px; font-weight: 700; }
+.section-title { color: var(--text); font-size: 20px; margin: 32px 0 12px; }
+.back { color: var(--muted); display: inline-block; margin-bottom: 8px; }
+.back:hover, .link:hover { color: var(--accent); }
+.link { color: var(--muted); }
+
+/* Поля та кнопки */
+.input, .select {
+  background: var(--card);
+  border: 1px solid transparent;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font: inherit;
+}
+.input { width: 100%; }
+.input:focus, .select:focus { outline: none; border-color: var(--accent); }
+.filters { display: flex; gap: 12px; flex-wrap: wrap; }
+.filters .input { width: 240px; }
+.filters .select { min-width: 150px; }
+
+.btn {
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 28px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+/* Каталог: картки у два стовпці */
+.cards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+@media (max-width: 800px) { .cards-grid { grid-template-columns: 1fr; } }
+
+.anime-card {
+  display: flex;
+  gap: 18px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--tab);
+  border-radius: 10px;
+  transition: transform .15s, border-color .15s;
+}
+.anime-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+
+.anime-card-poster {
+  position: relative;
+  flex: 0 0 140px;
+  aspect-ratio: 2 / 3;
+  background: var(--card-dark);
+  border-radius: 4px;
+}
+.play {
+  position: absolute; top: 8px; left: 8px;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: #fff; color: #111;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; padding-left: 2px;
+}
+.anime-card-info { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.field-title {
+  font-weight: 700; font-size: 18px;
+  padding-bottom: 6px; border-bottom: 1px solid var(--tab);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.fields { margin-top: 10px; font-size: 14px; color: var(--muted); display: grid; gap: 2px; }
+.fields span { color: var(--text); }
+.anime-card-bottom { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 12px; }
+
+/* Зірки та бейдж */
+.stars { display: inline-flex; gap: 2px; font-size: 22px; line-height: 1; }
+.star {
+  background: linear-gradient(90deg, var(--star) var(--fill), var(--star-off) var(--fill));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.badge {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-size: 14px;
+}
+
+/* Пагінація */
+.pagination { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 32px; flex-wrap: wrap; }
+.page-btn { background: transparent; border: none; color: var(--muted); font: inherit; min-width: 28px; height: 28px; cursor: pointer; border-radius: 4px; }
+.page-btn:hover { color: var(--text); }
+.page-btn.active { background: var(--accent); color: var(--bg); font-weight: 700; }
+.page-gap { color: var(--muted); }
+
+/* Сторінка аніме */
+.details-top { display: flex; gap: 28px; background: var(--card); border-radius: 10px; padding: 20px; margin-top: 12px; }
+.details-poster { flex: 0 0 220px; aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; }
+.details-info { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+.details-rating { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 700px) { .details-top { flex-direction: column; } .details-poster { width: 180px; flex-basis: auto; } }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { background: var(--card-dark); border-radius: 999px; padding: 4px 14px; font-size: 14px; }
+.tag:hover { color: var(--accent); }
+
+.block { background: var(--card); border-radius: 10px; padding: 20px; }
+.description { white-space: pre-line; }
+
+.characters { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 14px; }
+.character img, .character-ph { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; background: var(--card-dark); }
+.character .small { font-size: 13px; margin-top: 4px; }
+
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.error { color: var(--error); }
+.state { text-align: center; padding: 56px 0; color: var(--muted); }
+.state.error { color: var(--error); }
+
+/* Вхід, реєстрація, код — форма на PNG-блобі з макета */
+.auth-wrap { display: flex; justify-content: center; padding: 24px 0; }
+.auth-blob {
+  background: center / 100% 100% no-repeat;
+  display: flex; flex-direction: column; gap: 14px; text-align: center; align-items: stretch;
+}
+.auth-blob.auth-tall { width: min(520px, 100%); aspect-ratio: 2314 / 1791; background-image: url(/blob-1.png); padding: 15% 18%; justify-content: center; }
+.auth-blob.auth-wide { width: min(700px, 100%); aspect-ratio: 2458 / 1269; background-image: url(/blob-2.png); padding: 9% 20%; justify-content: center; }
+.auth-blob h1 { font-size: 20px; margin-bottom: 2px; }
+.auth-blob .btn { align-self: center; }
+.auth-links { display: flex; justify-content: center; gap: 20px; font-size: 14px; flex-wrap: wrap; }
+@media (max-width: 560px) { .auth-blob.auth-tall, .auth-blob.auth-wide { aspect-ratio: auto; padding: 56px 40px; gap: 10px; } }
+
+.d-banner { border-radius: 14px; overflow: hidden; margin-bottom: 18px; max-height: 200px; }
+.d-banner img { width: 100%; height: 200px; object-fit: cover; display: block; }
+a.d-trailer { display: block; text-align: center; text-decoration: none; }
+.manga-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.manga-card .manga-poster { aspect-ratio: 3 / 4; width: 100%; background: var(--card-dark); border-radius: 10px; }
+.manga-card .manga-name { margin-top: 6px; text-align: center; font-size: 14px; }
+
+/* ===== Шапка ===== */
+.header { background: var(--nav); border-bottom: 1px solid var(--bg); }
+.header-inner { max-width: 1280px; margin: 0 auto; height: 80px; padding: 0 24px; display: flex; align-items: center; gap: 28px; }
+.logo { display: flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 800; }
+.logo b { color: var(--logo-2); }
+.logo-moon { font-size: 34px; color: var(--logo-1); }
+.nav { display: flex; gap: 8px; margin-right: auto; }
+.nav-link { padding: 12px 24px; font-weight: 600; font-size: 14px; border-radius: 50% 42% 48% 52% / 55% 45% 55% 45%; }
+.nav-link.active { color: var(--accent); background: var(--tab); }
+.nav-link.disabled { color: var(--muted); cursor: default; }
+.nav-link:not(.active):not(.disabled):hover { color: var(--accent); }
+.search { display: flex; align-items: center; background: var(--field); border-radius: 6px; padding: 0 10px; width: 240px; }
+.search input { flex: 1; background: none; border: none; color: var(--text); font: italic 14px inherit; padding: 10px 0; outline: none; }
+.search button { background: none; border: none; cursor: pointer; font-size: 20px; line-height: 1; color: var(--icon); }
+.user-box { display: flex; align-items: center; gap: 10px; font-size: 14px; white-space: nowrap; }
+.user-name { font-weight: 700; text-align: right; }
+.user-logout { background: none; border: none; border-top: 1px solid var(--muted); color: var(--muted); font-size: 12px; cursor: pointer; padding: 0; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--muted); }
+.lang { background: var(--tab); border: none; color: var(--text); padding: 10px 28px; border-radius: 4px; font-size: 12px; }
+@media (max-width: 1000px) { .header-inner { flex-wrap: wrap; height: auto; padding: 12px 16px; gap: 12px; } .search { width: 100%; } }
+
+/* ===== Головна ===== */
+.strip { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; }
+.strip-item { flex: 0 0 120px; }
+.strip-poster { aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; border: 1px solid var(--tab); }
+.strip-item:hover .strip-poster { border-color: var(--accent); }
+.strip-name { font-size: 12px; text-align: center; margin-top: 4px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.banner { margin: 20px 0; height: 150px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 800;
+  background: linear-gradient(120deg, #3b2f4f, #7a4a52 45%, #2d3354); }
+.banner span { color: var(--logo-2); }
+.home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+@media (max-width: 1000px) { .home-grid { grid-template-columns: 1fr; } }
+.section-title.first { margin-top: 0; }
+.home .anime-card-poster { flex-basis: 110px; }
+.views { color: var(--muted); font-size: 13px; }
+.anime-card-bottom { gap: 8px; }
+
+/* ===== Права колонка ===== */
+.sidebar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; min-width: 0; }
+.side-box { background: var(--gap); border-radius: 10px; padding: 14px; min-width: 0; }
+.side-box h3 { margin: 0 0 12px; font-size: 18px; padding-bottom: 6px; border-bottom: 1px solid var(--muted); }
+.news-item { display: grid; grid-template-columns: 90px 1fr; grid-template-rows: auto auto; gap: 4px 12px; background: var(--card); border-radius: 6px; padding: 10px; margin-bottom: 12px; }
+.news-thumb { grid-row: 1; background: var(--card-dark); height: 56px; border-radius: 3px; }
+.news-text { align-self: center; text-align: center; font-size: 14px; }
+.news-title { grid-column: 1; font-size: 13px; text-align: center; }
+.article-row { background: var(--card); border-radius: 4px; padding: 6px 10px; margin-bottom: 8px; font-size: 13px; text-align: center; color: var(--muted); }
+.manga-row { display: flex; align-items: center; justify-content: space-between; font-size: 28px; color: var(--muted); }
+.manga-poster { width: 120px; aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; }
+.manga-name { text-align: center; font-size: 14px; margin-top: 6px; }
+
+/* ===== Підвал ===== */
+.footer { margin-top: 0; background: linear-gradient(110deg, #2c3358 0%, #6b4a5e 35%, #3a2f4a 60%, #1c1a2c 100%); }
+.footer-inner { max-width: 1280px; margin: 0 auto; padding: 28px 24px 24px; }
+.footer-cols { display: flex; gap: 14px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
+.footer-col { background: rgba(64, 64, 99, .85); border-radius: 18px; padding: 16px 22px; min-width: 170px; text-align: center; }
+.footer-title { font-weight: 700; }
+.footer-col hr { border: none; border-top: 1px solid #111; margin: 10px 0; }
+.footer-item { font-size: 12px; text-align: left; margin-bottom: 8px; }
+.footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 28px; }
+.support { background: rgba(64, 64, 99, .85); border-radius: 16px; padding: 12px 22px; text-align: center; font-size: 12px; }

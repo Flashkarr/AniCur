@@ -1,0 +1,3 @@
+/* Обкладинки тайтлів (coverImageUrl з API) */
+.ac-poster, .strip-poster, .d-poster, .d-top-poster, .d-tile-poster { overflow: hidden; }
+.ac-poster img, .strip-poster img, .d-poster img, .d-top-poster img, .d-tile-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }

@@ -1,0 +1,70 @@
+/* Аватар */
+.av { position: relative; display: inline-block; border-radius: 50%; background: var(--muted); }
+.av img, .av-ph { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: grid; place-items: center; color: var(--bg); font-weight: 700; }
+.av-dot { position: absolute; right: 0; bottom: 0; border-radius: 50%; border: 2px solid var(--gap); box-sizing: content-box; }
+
+/* Коментарі */
+.cm { background: var(--gap); padding: 18px; display: grid; gap: 18px; }
+.cm-new { display: flex; gap: 16px; }
+.cm-new-main { flex: 1; display: grid; gap: 8px; min-width: 0; }
+.cm-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.cm-login { color: var(--muted); }
+.cm-item { display: flex; gap: 16px; }
+.cm-item.reply { margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--tab); }
+.cm-main { flex: 1; min-width: 0; }
+.cm-meta { display: flex; gap: 18px; font-size: 12px; color: var(--muted); align-items: baseline; }
+.cm-meta b { color: var(--text); font-size: 14px; }
+.cm-text { background: var(--card); padding: 8px 12px; margin: 4px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cm-actions { display: flex; gap: 18px; align-items: center; font-size: 13px; }
+.cm-link { background: none; border: none; color: var(--text); font: inherit; cursor: pointer; padding: 0; }
+.cm-link:hover { color: var(--accent); }
+.cm-link.del:hover { color: var(--error); }
+.cm-like { background: none; border: none; color: var(--like); font: inherit; font-size: 15px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; padding: 0; }
+.cm-like.on { color: var(--like-on); }
+.cm-like span { font-size: 13px; color: var(--muted); }
+.cm-reply-form { display: grid; gap: 8px; margin-top: 10px; }
+.cm-pages { display: flex; justify-content: center; align-items: center; gap: 8px; color: var(--muted); flex-wrap: wrap; }
+.cm-pages button { min-width: 34px; height: 34px; padding: 0 8px; background: var(--card); border: none; color: var(--text); font: inherit; border-radius: 6px; cursor: pointer; }
+.cm-pages button:hover:not(:disabled) { background: var(--tab); color: var(--accent); }
+.cm-pages button.on { background: var(--accent); color: var(--bg); font-weight: 700; }
+.cm-pages button:disabled { opacity: .4; cursor: default; }
+@media (max-width: 600px) { .cm-item.reply { padding-left: 8px; } .cm-item { gap: 10px; } }
+
+/* Оцінки */
+.d-rate-info { color: var(--muted); font-size: 13px; }
+.d-rate-info b { color: var(--accent); }
+.d-rate-clear { background: none; border: none; color: var(--muted); font: inherit; font-size: 13px; text-decoration: underline; cursor: pointer; }
+
+/* Статуси */
+.status-pick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; justify-content: center; }
+.status-pick button { display: inline-flex; align-items: center; gap: 6px; background: var(--tab); border: 2px solid transparent; color: var(--text); font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+.status-pick button.on { border-color: var(--accent); }
+.status-pick i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.status-line { display: inline-flex; align-items: center; gap: 6px; }
+.status-line i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.dd-status { display: grid; border-top: 1px solid var(--bg); }
+.dd-status button { display: flex; align-items: center; gap: 8px; justify-content: flex-start; }
+.dd-status i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.dd-links { display: grid; border-top: 1px solid var(--bg); }
+.dd-status button.on { color: var(--accent); }
+
+/* Історія, мої коментарі */
+.hs-list { display: grid; gap: 12px; }
+.hs-item { display: flex; gap: 16px; align-items: center; background: var(--card); border-radius: 8px; padding: 10px 14px; }
+.hs-poster { width: 56px; aspect-ratio: 2 / 3; background: var(--card-dark); border-radius: 4px; overflow: hidden; flex: 0 0 56px; }
+.hs-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hs-info { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.hs-info b { font-size: 16px; }
+.hs-kind { justify-self: start; border: 1px solid currentColor; border-radius: 999px; padding: 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .05em; line-height: 1.7; text-transform: uppercase; white-space: nowrap; }
+.hs-kind.anime { color: var(--accent); }
+.hs-kind.manga { color: #b79bff; }
+.hs-actions { display: flex; justify-content: flex-end; margin-bottom: 14px; }
+.mc-reply-tag { font-size: 12px; color: var(--accent); }
+.mc-reply { gap: 20px; font-size: 14px; }
+.mc-reply .cm-like { font-size: 22px; }
+.pe-avatar-box { display: grid; gap: 10px; justify-items: center; }
+.pe-msg { text-align: center; }
+.pe-msg.ok { color: #2ecc71; }
+.status-hint { text-align: center; margin-top: 12px; }
+.status-hint + .status-pick { margin-top: 4px; }
+.cm-meta a:hover b { color: var(--accent); }
