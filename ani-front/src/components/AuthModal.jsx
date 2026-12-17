@@ -4,6 +4,10 @@ import { useAuthModal } from "../AuthModalContext";
 import { PRIVACY } from "../privacyText";
 import "../styles/auth.css";
 
+const SWAP_MS = 1000;
+const LEAVE_MS = 1000;
+const motion = () => (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? 0 : 1);
+
 const errText = (err) => (err.message === "Failed to fetch" ? "Бекенд недоступний." : err.message);
 
 export function PrivacyText() {
@@ -22,21 +26,40 @@ export default function AuthModal() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [codeSent, setCodeSent] = useState(false);
+  const [shown, setShown] = useState(mode);
+  const [phase, setPhase] = useState(mode ? "enter" : null);
+  const [prev, setPrev] = useState(mode);
+
+  if (mode !== prev) {
+    setPrev(mode);
+    if (!prev) { setShown(mode); setPhase("enter"); }
+    else if (!mode) setPhase("leave");
+    else setPhase("swap-out");
+  }
+
+  useEffect(() => {
+    if (phase !== "swap-out" && phase !== "leave") return;
+    const t = setTimeout(() => {
+      if (phase === "leave") { setShown(null); setPhase(null); }
+      else { setShown(mode); setPhase("swap-in"); }
+    }, (phase === "leave" ? LEAVE_MS : SWAP_MS) * motion());
+    return () => clearTimeout(t);
+  }, [phase, mode]);
 
   const set = (k) => (e) => setF({ ...f, [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value });
   const go = (m) => { setError(""); setMode(m); };
 
   // Esc закриває вікно, а сторінка під ним не прокручується
   useEffect(() => {
-    if (!mode) return;
+    if (!shown) return;
     const onKey = (e) => e.key === "Escape" && close();
     document.addEventListener("keydown", onKey);
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => { document.removeEventListener("keydown", onKey); document.body.style.overflow = overflow; };
-  }, [mode, close]);
+  }, [shown, close]);
 
-  if (!mode) return null;
+  if (!shown) return null;
 
   const submitLogin = async (e) => {
     e.preventDefault();
@@ -57,16 +80,16 @@ export default function AuthModal() {
     finally { setBusy(false); }
   };
 
-  const tall = mode === "register";
+  const tall = shown === "register";
 
   return (
-    <div className="am-backdrop" onMouseDown={(e) => e.target === e.currentTarget && close()}>
+    <div className={`am-backdrop am-${phase}`} onMouseDown={(e) => e.target === e.currentTarget && close()}>
       <div className={`am-dialog ${tall ? "am-tall" : "am-wide"}`} role="dialog" aria-modal="true">
         <button type="button" className="am-close" onClick={close} aria-label="Закрити">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M5 5l14 14M19 5L5 19" /></svg>
         </button>
 
-        {mode === "login" && (
+        {shown === "login" && (
           <form className="am-form" onSubmit={submitLogin}>
             <h1>Вхід</h1>
             <input className="am-field" placeholder="Логін (email або ім'я)" value={f.login} onChange={set("login")} required autoFocus />
@@ -80,7 +103,7 @@ export default function AuthModal() {
           </form>
         )}
 
-        {mode === "register" && (
+        {shown === "register" && (
           <form className="am-form" onSubmit={submitRegister}>
             <h1>Реєстрація</h1>
             <input className="am-field" placeholder="Логін" value={f.username} onChange={set("username")} required minLength={3} maxLength={50} autoFocus />
@@ -98,7 +121,7 @@ export default function AuthModal() {
           </form>
         )}
 
-        {mode === "confirm" && (
+        {shown === "confirm" && (
           <form className="am-form" onSubmit={(e) => { e.preventDefault(); setCodeSent(true); }}>
             <h1>Введіть код підтвердження</h1>
             <input className="am-field" inputMode="numeric" maxLength={6} placeholder="Код з листа" value={f.code} onChange={set("code")} required />

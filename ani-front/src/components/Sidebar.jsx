@@ -12,7 +12,7 @@ const YEARS = yearsList();
 const NEWS_COUNT = 6;
 const ARTICLES_COUNT = 8;
 
-// Випадаючий вибір (рік або місяць)
+// Випадаючий вибір рік(місяць)
 function Picker({ label, value, options, cols, onChange, render = (o) => o }) {
   const [open, setOpen] = useState(false);
   const ref = useRef(null);

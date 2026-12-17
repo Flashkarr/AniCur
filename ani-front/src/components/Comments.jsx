@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { api } from "../api";
 import { useAuth } from "../AuthContext";
 import Avatar from "./Avatar";
+import LikeHeart from "./LikeHeart";
 import { useLang } from "../i18n/LangContext";
 import { useAuthModal } from "../AuthModalContext";
 import "../styles/comments.css";
@@ -50,7 +51,7 @@ function Item({ c, isReply, canWrite, me, onLike, onDelete, onReply, replyOpen, 
         <div className="cm-actions">
           <button type="button" className="cm-link" onClick={() => onReply(replyOpen ? null : replyTo)}>Відповісти</button>
           <button type="button" className={`cm-like${c.likedByMe ? " on" : ""}`} onClick={() => onLike(c.id)} title="Подобається">
-            {c.likedByMe ? "♥" : "♡"} <span>{c.likes}</span>
+            <LikeHeart on={!!c.likedByMe} /> <span>{c.likes}</span>
           </button>
           {mine && <button type="button" className="cm-link del" onClick={() => onDelete(c.id)}>Видалити</button>}
         </div>

@@ -22,6 +22,10 @@
 .cm-like { background: none; border: none; color: var(--like); font: inherit; font-size: 15px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; padding: 0; }
 .cm-like.on { color: var(--like-on); }
 .cm-like span { font-size: 13px; color: var(--muted); }
+.cm-like .like-heart { position: relative; display: inline-block; width: 1.2em; height: 1.2em; }
+.cm-like .like-heart-glyph { position: absolute; inset: 0; display: grid; place-items: center; font-size: 1em; color: inherit; }
+.cm-like .like-heart-anim { position: absolute; left: 50%; top: 50%; width: 4.6em; height: 3.9em; transform: translate(-50%, -50%); pointer-events: none; }
+.cm-like .like-heart-anim svg { display: block; }
 .cm-reply-form { display: grid; gap: 8px; margin-top: 10px; }
 .cm-pages { display: flex; justify-content: center; align-items: center; gap: 8px; color: var(--muted); flex-wrap: wrap; }
 .cm-pages button { min-width: 34px; height: 34px; padding: 0 8px; background: var(--card); border: none; color: var(--text); font: inherit; border-radius: 6px; cursor: pointer; }

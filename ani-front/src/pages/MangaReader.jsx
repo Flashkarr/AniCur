@@ -34,7 +34,7 @@ export default function MangaReader() {
     if (!user || !ch) return undefined;
     const t = setTimeout(() => { api.addMangaHistory(id, ch.number ?? null).catch(() => {}); }, 500);
     return () => clearTimeout(t);
-  }, [user?.id, id, ch?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [user?.id, id, ch?.id]);
 
   const open = useCallback((cid) => cid && navigate(`/manga/${id}/chapter/${cid}`), [id, navigate]);
   const chooseMode = (m) => { setMode(m); localStorage.setItem("readerMode", m); setPage(0); };

@@ -12,7 +12,6 @@ export function AuthModalProvider({ children }) {
   return <AuthModalContext.Provider value={value}>{children}</AuthModalContext.Provider>;
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
 export const useAuthModal = () => useContext(AuthModalContext);
 
 // Для старих адрес /login, /register, /confirm: відкриваємо вікно й повертаємося на головну

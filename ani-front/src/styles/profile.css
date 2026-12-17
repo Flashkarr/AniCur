@@ -42,6 +42,16 @@
 .pe-avatar-row { display: flex; align-items: center; gap: 40px; }
 .pe-avatar { width: 160px; height: 160px; border-radius: 50%; background: var(--muted); }
 .pe-actions { display: flex; justify-content: center; gap: 100px; margin-top: 10px; }
+.page-swap { animation: page-in .6s linear both; }
+.page-swap.out { animation: page-out .6s linear .4s both; pointer-events: none; }
+.pf-btn.pf-flash { animation: pf-flash .4s ease-in-out; }
+.pf-btn.primary.pf-flash { animation-name: pf-flash-save; }
+.pf-btn.pf-flash:disabled { opacity: 1; }
+@keyframes page-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes page-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes pf-flash { 50% { background: #805cad; } }
+@keyframes pf-flash-save { 50% { background: #ba84ff; } }
+@media (prefers-reduced-motion: reduce) { .page-swap, .page-swap.out, .pf-btn.pf-flash { animation: none; } }
 @media (max-width: 700px) { .pe-section { padding: 20px 16px; } .pe-row { flex-direction: column; align-items: stretch; gap: 6px; } .pe-row span { min-width: 0; } }
 
 /* Мої коментарі */

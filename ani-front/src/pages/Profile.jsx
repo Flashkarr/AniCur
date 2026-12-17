@@ -3,6 +3,7 @@ import { useAuth } from "../AuthContext";
 import { api } from "../api";
 import Avatar from "../components/Avatar";
 import { STATUSES } from "../status";
+import { usePageSwitch, plainClick } from "../usePageSwitch";
 import "../styles/profile.css";
 import "../styles/comments.css";
 import "../styles/news.css";
@@ -11,6 +12,7 @@ const fmtDate = (d, time) => (d ? new Date(d)[time ? "toLocaleString" : "toLocal
 
 export default function Profile() {
   const { user, loading, setUser } = useAuth();
+  const { leaving, go } = usePageSwitch();
   if (loading) return <div className="state">Завантаження…</div>;
   if (!user) return <Navigate to="/login" replace />;
 
@@ -19,7 +21,7 @@ export default function Profile() {
   };
 
   return (
-    <div>
+    <div className={`page-swap${leaving ? " out" : ""}`}>
       <h1 className="page-title">Профіль</h1>
       <section className="pf-card">
         <div className="pf-top">
@@ -47,7 +49,7 @@ export default function Profile() {
         </div>
         <div className="pf-label">О собі:</div>
         <div className="pf-about" data-notranslate>{user.about}</div>
-        <div className="pf-actions"><Link to="/profile/edit" className="pf-btn">Редагувати профіль</Link></div>
+        <div className="pf-actions"><Link to="/profile/edit" className={`pf-btn${leaving ? " pf-flash" : ""}`} onClick={(e) => { if (!plainClick(e)) return; e.preventDefault(); go("/profile/edit"); }}>Редагувати профіль</Link></div>
       </section>
     </div>
   );

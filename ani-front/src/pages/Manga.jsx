@@ -49,7 +49,6 @@ export default function Manga() {
   useEffect(() => {
     const t = setTimeout(() => { if (searchInput !== search) update({ search: searchInput, page: "" }); }, 400);
     return () => clearTimeout(t);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchInput]);
 
   useEffect(() => {

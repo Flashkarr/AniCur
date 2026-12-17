@@ -1,9 +1,10 @@
 import { useRef, useState } from "react";
-import { Link, Navigate, useNavigate } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
 import { useAuth } from "../AuthContext";
 import { api } from "../api";
 import Avatar from "../components/Avatar";
 import RegionPicker from "../components/RegionPicker";
+import { usePageSwitch, plainClick } from "../usePageSwitch";
 import "../styles/profile.css";
 import "../styles/comments.css";
 
@@ -37,7 +38,7 @@ const FIELDS = [
 
 export default function ProfileEdit() {
   const { user, loading, setUser } = useAuth();
-  const navigate = useNavigate();
+  const { leaving, go } = usePageSwitch();
   const fileRef = useRef(null);
   const [form, setForm] = useState(null);
   const [avatar, setAvatar] = useState(undefined);
@@ -73,7 +74,7 @@ export default function ProfileEdit() {
         newPassword: f.newPassword || null,
       });
       setUser(updated);
-      navigate("/profile");
+      go("/profile", "save");
     } catch (err) {
       setMsg({ text: err.message === "Failed to fetch" ? "Бекенд недоступний." : err.message, ok: false });
     } finally {
@@ -93,7 +94,7 @@ export default function ProfileEdit() {
   ));
 
   return (
-    <div>
+    <div className={`page-swap${leaving ? " out" : ""}`}>
       <h1 className="page-title">Редагування профілю</h1>
       <form className="pe-card" onSubmit={submit}>
         <div className="pe-section">{group(0)}</div>
@@ -111,8 +112,8 @@ export default function ProfileEdit() {
           <textarea className="pe-input" rows={4} maxLength={1000} value={f.about} onChange={set("about")} />
           {msg.text && <div className={`pe-msg ${msg.ok ? "ok" : "error"}`}>{msg.text}</div>}
           <div className="pe-actions">
-            <Link to="/profile" className="pf-btn">Скасувати</Link>
-            <button type="submit" className="pf-btn primary" disabled={busy}>{busy ? "Збереження…" : "Зберегти"}</button>
+            <Link to="/profile" className="pf-btn" onClick={(e) => { if (!plainClick(e)) return; e.preventDefault(); go("/profile"); }}>Скасувати</Link>
+            <button type="submit" className={`pf-btn primary${leaving === "save" ? " pf-flash" : ""}`} disabled={busy || !!leaving}>{busy ? "Збереження…" : "Зберегти"}</button>
           </div>
         </div>
       </form>

@@ -52,7 +52,7 @@ export default function Home() {
         <button type="button" className="strip-next" aria-label="Далі" onClick={() => skip(1)}>›</button>
       </div>
 
-      {/* Банер з артом (картинка: public/banner.jpg) */}
+      {/* Банер з артом */}
       <div className="banner"><h1>Вітаємо на нашому сайті</h1></div>
 
       <div className="home-grid">

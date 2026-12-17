@@ -1,7 +1,7 @@
 import { assetUrl } from "../api";
 import { statusOf } from "../status";
 
-// Круглий аватар; якщо передано status — з кольоровою точкою статусу
+// Круглий аватар
 export default function Avatar({ url, size = 40, status, name = "" }) {
   const src = assetUrl(url);
   return (

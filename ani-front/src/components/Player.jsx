@@ -71,10 +71,10 @@ function VideoPlayer({ src, resetKey, onNext, hasNext, nextLabel, autoPlay, outr
     fired.current = false;
     if (first.current) { first.current = false; return; }
     const v = video.current;
-    if (!v) return; // після помилки елемент створиться заново і стартує сам (autoPlay)
+    if (!v) return; // після помилки елемент створиться заново і стартує сам
     if (v.currentTime > 0) v.currentTime = 0; // те саме демо-відео для різних серій
     if (autoPlay) v.play().catch(() => {}); else v.pause();
-  }, [resetKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [resetKey]); 
 
   // Перехід на наступну серію: один раз на серію (кнопка, відлік після кінця або клавіша N)
   const goNext = useCallback(() => {
@@ -83,7 +83,6 @@ function VideoPlayer({ src, resetKey, onNext, hasNext, nextLabel, autoPlay, outr
     onNext?.();
   }, [hasNext, onNext]);
 
-  // HLS (.m3u8): Safari грає сам, в інших браузерах підключається hls.js
   useEffect(() => {
     const v = video.current;
     if (!v || !isHls(src)) return;
@@ -140,8 +139,8 @@ function VideoPlayer({ src, resetKey, onNext, hasNext, nextLabel, autoPlay, outr
     return () => document.removeEventListener("fullscreenchange", onFs);
   }, []);
 
-  // Клавіші: ← / → перемотують на 10 с на всій сторінці, поки на ній є плеєр (не потрібно спершу клікати на відео).
-  // Пробіл, K, F, M, N і ↑/↓ (гучність) працюють, коли фокус усередині плеєра. У полях вводу клавіші не чіпаємо.
+  // Клавіші: <- / -> перемотують на 10 с на всій сторінці, поки на ній є плеєр (не потрібно спершу клікати на відео).
+  // Пробіл, K, F, M, N, (гучність) працюють, коли фокус усередині плеєра. У полях вводу клавіші не чіпаємо.
   const onKey = (e) => {
     if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
     const t = e.target, tag = t?.tagName;
@@ -256,7 +255,7 @@ function VideoPlayer({ src, resetKey, onNext, hasNext, nextLabel, autoPlay, outr
   );
 }
 
-// Серія без відео на сайті: просте пояснення, без посилань на сторонні сервіси
+// Серія без відео на сайті
 function NoVideo({ ep, isAdmin }) {
   return (
     <div className="pl-nov">
